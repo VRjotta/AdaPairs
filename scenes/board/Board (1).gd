@@ -140,6 +140,7 @@ func iniciar_fase(numero: int) -> void:
 	pode_clicar = true
 
 
+@warning_ignore("unused_parameter")
 func _gerar_itens(numero_fase: int, pares: int) -> Array:
 	var itens: Array = []
 	for i in range(pares):

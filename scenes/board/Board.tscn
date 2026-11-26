@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://chqgpvx4bstlk" path="res://scenes/board/Board (1).gd" id="1_6puts"]
 [ext_resource type="Texture2D" uid="uid://bldlkx6jnjd7y" path="res://assets/images/Tabuleiro.png" id="2_4vko3"]
+[ext_resource type="PackedScene" uid="uid://dh8l0b5w68aoo" path="res://scenes/turn_manager/turn_manager.tscn" id="3_v01b6"]
+[ext_resource type="PackedScene" uid="uid://dedsragb4jowo" path="res://scenes/turn_manager/Score.tscn" id="3_wjfn2"]
 
 [node name="Board" type="Control" unique_id=127724548]
 layout_mode = 3
@@ -11,7 +13,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6puts")
-fator_tamanho = 0.92
+fator_tamanho = 1.2
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=997548699]
 layout_mode = 1
@@ -51,3 +53,15 @@ offset_left = -0.84002686
 offset_top = 0.1199646
 offset_right = 0.47998047
 offset_bottom = 0.11993408
+
+[node name="TurnManager" parent="." unique_id=997672089 instance=ExtResource("3_v01b6")]
+
+[node name="Score" parent="." unique_id=1232219660 instance=ExtResource("3_wjfn2")]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.017
+anchor_bottom = 0.0
+offset_right = -19.584002
+grow_horizontal = 1
+grow_vertical = 1
+metadata/_edit_group_ = true
