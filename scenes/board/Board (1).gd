@@ -9,13 +9,16 @@ const CARD_SCENE = preload("res://scenes/card/Card.tscn")
 # FASE 2: Desativada / Comentada
 # const RESUME_CARD_PATH = "res://scenes/card/ResumeCard.tscn"
 
+# Balão com nome e resumo ao passar o mouse sobre uma carta resolvida
+const ResumoHover = preload("res://scenes/board/ResumoHover.gd") # ajuste o caminho onde salvou o arquivo
+
 const Slow_Music = preload("res://sounds/Música Slow AdaPairs.mp3")
 # FASE 2: Desativada / Comentada
 # const Fast_Music = preload("res://sounds/Música Fast AdaPairs.mp3")
 
 # Fontes
-const FONT_PATH = "res://assets/fontes/Always in the Star.ttf"   # vitória
-const FONT_TEXTO_PATH = "res://assets/fontes/Fredoka-Bold.ttf"   # placar e turnos
+const FONT_PATH = "res://assets/fontes/Poppins-Medium.ttf"        # vitória (legível; a "Always in the Star" cansava a leitura)
+const FONT_TEXTO_PATH = "res://assets/fontes/Poppins-Medium.ttf"   # placar e turnos
 
 # Pontuação
 const PONTOS_ACERTO: int = 100
@@ -23,10 +26,10 @@ const PENALIDADE_ERRO: int = 10
 
 # Destaque visual dos jogadores (índice 0 = Jogador 1, 1 = Jogador 2...)
 const CORES_JOGADORES: Array[Color] = [
-	Color("e63977"), # rosa    (Jogador 1)
-	Color("2e9cdb"), # azul    (Jogador 2)
-	Color("f2a900"), # amarelo (Jogador 3)
-	Color("3cb371"), # verde   (Jogador 4)
+	Color("#cfa349"), # Ouro Arabesco    (Jogador 1)
+	Color("#5a84d6"), # Azul Pervinca    (Jogador 2)
+	Color("#df8338"), # Âmbar Tostado (Jogador 3)
+	Color("#b892ff"), # Lavanda Luminoso   (Jogador 4)
 ]
 const OPACIDADE_INATIVO: float = 0.45
 const TAMANHO_ATIVO: int = 40
@@ -34,7 +37,11 @@ const TAMANHO_INATIVO: int = 30
 
 @export var quantidade_de_pares: int = 6
 @export var colunas: int = 8
+<<<<<<< HEAD
 @export var tempo_memorizacao_fase1: float = 7.0
+=======
+@export var tempo_memorizacao_fase1: float = 10.0
+>>>>>>> 0185d64f9e8f47e0b088a4c6d5dbb6ad50914022
 # @export var tempo_memorizacao_fase2: float = 0.0 # FASE 2
 @export var tempo_erro: float = 1.0
 @export var modo_autonomo: bool = false 
@@ -64,6 +71,7 @@ var jogador_atual: int = 0 # índice do jogador (0 = Jogador 1)
 # Vem da escolha no menu: 1 = singleplayer, 2 a 4 = multiplayer
 var num_jogadores: int = clampi(ConfigJogo.num_jogadores, 1, 4)
 var placar_labels: Array = [] # um Label por jogador, criado por código
+var resumo_hover: CanvasLayer # balão do resumo, criado por código
 var _token: int = 0 # identifica a fase atual; muda a cada iniciar_fase
 
 
@@ -82,10 +90,15 @@ func _ready() -> void:
 			mens_vitoria_label.add_theme_font_override("font", custom_font)
 		
 		# Aumenta o tamanho da fonte (ajuste o valor se quiser maior ou menor)
-		mens_vitoria_label.add_theme_font_size_override("font_size", 64)
+		mens_vitoria_label.add_theme_font_size_override("font_size", 55)
 		
 		# Aplica a cor verde
-		mens_vitoria_label.add_theme_color_override("font_color", Color.GREEN)
+		mens_vitoria_label.add_theme_color_override("font_color", Color("e6c34a"))
+
+		# Contorno escuro para a mensagem ler bem sobre a madeira
+		mens_vitoria_label.add_theme_color_override("font_outline_color", Color(0, 0, 0, 0.85))
+		mens_vitoria_label.add_theme_constant_override("outline_size", 12)
+		mens_vitoria_label.add_theme_constant_override("line_spacing", 8)
 
 	# Fonte do label de turno (opcional)
 	if turno_label and ResourceLoader.exists(FONT_TEXTO_PATH):
@@ -94,6 +107,10 @@ func _ready() -> void:
 
 	# Placar colorido (um label por jogador)
 	_criar_placar()
+
+	# Balão de resumo (hover nas cartas resolvidas)
+	resumo_hover = ResumoHover.new()
+	add_child(resumo_hover)
 
 	# Sistema de pontuação
 	par_acertado.connect(_on_par_acertado)
@@ -145,6 +162,9 @@ func iniciar_fase(numero: int) -> void:
 	pode_clicar = false
 	cartas_viradas.clear()
 
+	# Fecha qualquer balão de resumo que tenha ficado aberto
+	resumo_hover.esconder()
+
 	# Zera placar e turno ao começar o jogo
 	if numero == 1:
 		_resetar_jogo()
@@ -183,6 +203,10 @@ func iniciar_fase(numero: int) -> void:
 		nova_carta.custom_minimum_size = tamanho_carta
 		nova_carta.carta_clicada.connect(_on_carta_clicada)
 
+		# Hover: mostra o resumo só nas cartas resolvidas
+		nova_carta.mouse_entered.connect(_on_carta_mouse_entrou.bind(nova_carta))
+		nova_carta.mouse_exited.connect(resumo_hover.esconder.bind(nova_carta))
+
 	# Espera um frame para o GridContainer definir o tamanho final das cartas.
 	await get_tree().process_frame
 	if meu_token != _token:
@@ -202,6 +226,7 @@ func iniciar_fase(numero: int) -> void:
 	pode_clicar = true
 
 
+@warning_ignore("unused_parameter")
 func _gerar_itens(numero_fase: int, pares: int) -> Array:
 	# Sorteia quais mulheres entram nesta rodada (entre todas as do data)
 	var ids: Array = range(dados_mulheres.mulheres.size())
@@ -231,6 +256,14 @@ func _on_carta_clicada(carta_selecionada) -> void:
 
 	if cartas_viradas.size() == 2:
 		checar_par()
+
+
+# Mouse entrou em uma carta: se ela já foi resolvida, mostra nome e resumo
+func _on_carta_mouse_entrou(carta) -> void:
+	if carta.estado != carta.EstadoCarta.RESOLVIDA:
+		return
+	var dados = dados_mulheres.mulheres[carta.valor]
+	resumo_hover.mostrar(carta, dados["nome"], dados.get("resumo", ""))
 
 
 func checar_par() -> void:
@@ -282,7 +315,7 @@ func _terminar_fase() -> void:
 			mens_vitoria_label.add_theme_color_override(
 				"font_color", CORES_JOGADORES[venc % CORES_JOGADORES.size()])
 		else:
-			mens_vitoria_label.add_theme_color_override("font_color", Color.GREEN)
+			mens_vitoria_label.add_theme_color_override("font_color", Color("e6c34a"))
 
 		mens_vitoria_label.show()
 
