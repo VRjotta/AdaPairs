@@ -3,52 +3,51 @@
 [ext_resource type="Script" uid="uid://bflr35bscl1on" path="res://scenes/menu/tela_de_titulo2.gd" id="1_8yff0"]
 [ext_resource type="Texture2D" uid="uid://blodw2lhw0ijm" path="res://assets/images/CenarioLuzApagada.png" id="1_144tc"]
 [ext_resource type="VideoStream" uid="uid://c3cu705ano1lv" path="res://assets/videos/videoconfig2.ogv" id="2_fxypb"]
-[ext_resource type="Texture2D" uid="uid://bocetg18lrik2" path="res://assets/images/ConfiguracaoEscura.png" id="2_lekay"]
-[ext_resource type="Texture2D" uid="uid://ikyrx6x5u8ds" path="res://assets/images/configHLE.png" id="3_c40mi"]
 [ext_resource type="Texture2D" uid="uid://yratk1b6ef7c" path="res://assets/images/cenarioLuzLigada.png" id="3_ed6sr"]
 [ext_resource type="Script" uid="uid://duwfcqtv1110h" path="res://scenes/menu/cliqueIrregular.gd" id="3_lekay"]
-[ext_resource type="Texture2D" uid="uid://drgum2e10pc7o" path="res://assets/images/CreditosEscuro.png" id="3_txp6i"]
 [ext_resource type="VideoStream" uid="uid://d1t6inqis8wxc" path="res://assets/videos/Animacao1Player.ogv" id="3_vl8ne"]
 [ext_resource type="Script" uid="uid://ctlababb6ysue" path="res://scenes/menu/Button2.gd" id="4_ivd5k"]
 [ext_resource type="VideoStream" uid="uid://dythpcuse6eth" path="res://assets/videos/Animacao2Player.ogv" id="4_pw7of"]
-[ext_resource type="Texture2D" uid="uid://rmmbgjmowdso" path="res://assets/images/JogarEscuro.png" id="4_vs02p"]
 [ext_resource type="Texture2D" uid="uid://famth2u5g2ts" path="res://assets/images/Mulheres/TituloAdaPairs.png" id="5_pw7of"]
-[ext_resource type="Texture2D" uid="uid://co6p1jn1luve5" path="res://assets/images/JogarHightLidghtEscuro.png" id="5_vs02p"]
 [ext_resource type="AudioStream" uid="uid://do1isdjs1lf7q" path="res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3" id="6_gqsge"]
-[ext_resource type="Texture2D" uid="uid://dbkswoous0on4" path="res://assets/images/credhlee.png" id="6_qm6an"]
 [ext_resource type="Script" uid="uid://cdmk4qpsngtha" path="res://scenes/menu/button_3.gd" id="7_focq1"]
 [ext_resource type="Texture2D" uid="uid://dxoxp4o1mefrd" path="res://assets/images/CadeiraIluminada.png" id="12_1gryt"]
 [ext_resource type="Script" uid="uid://g0hipkk15788" path="res://scenes/menu/label_1p.gd" id="13_kxktu"]
 [ext_resource type="Texture2D" uid="uid://cee2gmyfdb3f3" path="res://assets/images/CadeiraIluminada2.png" id="13_nalgp"]
+[ext_resource type="Script" uid="uid://bpwl6wyp4u1e2" path="res://scenes/menu/arco.gd" id="13_psqfg"]
+[ext_resource type="Script" uid="uid://cetssthbfth0j" path="res://scenes/menu/label_opcoes.gd" id="15_fxypb"]
+[ext_resource type="Texture2D" uid="uid://bwcbunr4ypddf" path="res://assets/images/Botões/botaoescuro.png" id="15_gqsge"]
 [ext_resource type="Script" uid="uid://b8e2f1oh27lgf" path="res://scenes/menu/label_2p.gd" id="15_kxktu"]
+[ext_resource type="Texture2D" uid="uid://uv5vk6xojuta" path="res://assets/images/Botões/botaoEscuroHightLight.png" id="16_o78rl"]
+[ext_resource type="Script" uid="uid://bl66jvxdsrvnh" path="res://scenes/menu/label_creditos.gd" id="17_q01oy"]
 [ext_resource type="Texture2D" uid="uid://dc5p01htoqg1o" path="res://assets/images/pergaminho.png" id="21_fxypb"]
 [ext_resource type="AudioStream" uid="uid://16yyxn7tpwln" path="res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3" id="23_o78rl"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_dfquk"]
-atlas = ExtResource("2_lekay")
-region = Rect2(137.89648, 296.12842, 1661.8151, 419.49738)
+[sub_resource type="AtlasTexture" id="AtlasTexture_lexku"]
+atlas = ExtResource("15_gqsge")
+region = Rect2(71.000015, 153.00972, 820.1133, 193.26091)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_j6n3v"]
-atlas = ExtResource("3_c40mi")
-region = Rect2(63.156174, 149.12523, 835.91516, 207.83684)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_3dddl"]
-atlas = ExtResource("3_txp6i")
-region = Rect2(145.72134, 306.3244, 1637.6193, 386.6574)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_tjd0e"]
-atlas = ExtResource("6_qm6an")
-region = Rect2(72.77142, 155.35252, 813.3901, 191.32271)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_6k3e5"]
-atlas = ExtResource("4_vs02p")
-region = Rect2(142.22101, 293.09045, 1637.1101, 413.27783)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_txp6i"]
-atlas = ExtResource("5_vs02p")
-region = Rect2(57.431946, 153.91272, 845.1147, 191.75397)
+[sub_resource type="AtlasTexture" id="AtlasTexture_ra2dj"]
+atlas = ExtResource("16_o78rl")
+region = Rect2(67.172, 149.6743, 821.41785, 199.11769)
 
 [sub_resource type="BitMap" id="BitMap_c40mi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a5y6a"]
+atlas = ExtResource("15_gqsge")
+region = Rect2(68.888794, 152.16983, 827.4859, 198.06726)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdm56"]
+atlas = ExtResource("16_o78rl")
+region = Rect2(63.88141, 145.42224, 831.90826, 211.46613)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fxypb"]
+atlas = ExtResource("15_gqsge")
+region = Rect2(68.28694, 151.19545, 829.75323, 202.29863)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_psqfg"]
+atlas = ExtResource("16_o78rl")
+region = Rect2(63.934784, 146.47578, 833.22754, 206.97105)
 
 [sub_resource type="LabelSettings" id="LabelSettings_dc0wv"]
 font_size = 29
@@ -110,8 +109,8 @@ imagem_fundo = NodePath("CenarioLuzApagada")
 textura_luz_desligada = ExtResource("1_144tc")
 som_clique = NodePath("SomClique")
 som_voltar = NodePath("SomVoltar")
-botao_jogar = NodePath("Button")
-botao_configuracoes = NodePath("Button2")
+botao_jogar = NodePath("Jogar")
+botao_configuracoes = NodePath("Opcoes")
 painel_selecao = NodePath("PainelSelecao")
 botao_voltar_selecao = NodePath("BotãoVoltar")
 botao_1p = NodePath("PainelSelecao/Botão1P")
@@ -159,47 +158,91 @@ position = Vector2(234.99998, 148)
 scale = Vector2(0.31475002, 0.3048125)
 texture = ExtResource("5_pw7of")
 
-[node name="Button2" type="TextureButton" parent="." unique_id=660687011]
-layout_mode = 0
-offset_left = 107.0
-offset_top = 334.00003
-offset_right = 1768.0
-offset_bottom = 753.0
-scale = Vector2(0.157, 0.181)
-texture_normal = SubResource("AtlasTexture_dfquk")
-texture_hover = SubResource("AtlasTexture_j6n3v")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("4_ivd5k")
-
-[node name="Button3" type="TextureButton" parent="." unique_id=1282969362]
-layout_mode = 0
-offset_left = 109.00001
-offset_top = 428.00003
-offset_right = 1746.0
-offset_bottom = 814.0
-scale = Vector2(0.157, 0.181)
-texture_normal = SubResource("AtlasTexture_3dddl")
-texture_hover = SubResource("AtlasTexture_tjd0e")
-ignore_texture_size = true
-stretch_mode = 5
-script = ExtResource("7_focq1")
-
-[node name="Button" type="TextureButton" parent="." unique_id=1334317748 node_paths=PackedStringArray("meu_sprite")]
+[node name="Jogar" type="TextureButton" parent="." unique_id=1334317748 node_paths=PackedStringArray("meu_sprite")]
 layout_mode = 0
 offset_left = 108.0
 offset_top = 250.00002
-offset_right = 1757.0
-offset_bottom = 663.0
+offset_right = 1769.0
+offset_bottom = 669.0
 scale = Vector2(0.157, 0.157)
-texture_normal = SubResource("AtlasTexture_6k3e5")
-texture_hover = SubResource("AtlasTexture_txp6i")
+texture_normal = SubResource("AtlasTexture_lexku")
+texture_hover = SubResource("AtlasTexture_ra2dj")
 texture_click_mask = SubResource("BitMap_c40mi")
 ignore_texture_size = true
 stretch_mode = 5
 script = ExtResource("3_lekay")
 meu_sprite = NodePath("../CenarioLuzApagada")
 nova_imagem = ExtResource("3_ed6sr")
+
+[node name="LabelJogar" type="Label" parent="Jogar" unique_id=2137974612]
+layout_mode = 0
+offset_left = 522.293
+offset_top = 6.369339
+offset_right = 1140.293
+offset_bottom = 426.7514
+theme_override_colors/font_color = Color(1, 1, 1, 0)
+theme_override_font_sizes/font_size = 200
+text = "Jogar"
+script = ExtResource("13_psqfg")
+radius = 700.0
+letter_spacing = 16.0
+text_color = Color(0.0142752165, 0.014275218, 0.014275218, 1)
+
+[node name="Opcoes" type="TextureButton" parent="." unique_id=660687011]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 334.00003
+offset_right = 1768.0
+offset_bottom = 753.0
+scale = Vector2(0.157, 0.181)
+texture_normal = SubResource("AtlasTexture_a5y6a")
+texture_hover = SubResource("AtlasTexture_cdm56")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("4_ivd5k")
+
+[node name="LabelOpcoes" type="Label" parent="Opcoes" unique_id=1376894118]
+layout_mode = 0
+offset_left = 554.14014
+offset_top = 16.574436
+offset_right = 1092.1404
+offset_bottom = 421.57446
+theme_override_colors/font_color = Color(0.016385159, 0.006189262, 0.0002655114, 1)
+theme_override_font_sizes/font_size = 200
+text = "Opções
+"
+script = ExtResource("15_fxypb")
+radius = 735.0
+letter_spacing = 16.0
+text_color = Color(0.015686275, 0.015686275, 0.015686275, 1)
+
+[node name="Creditos" type="TextureButton" parent="." unique_id=1282969362]
+layout_mode = 0
+offset_left = 107.0
+offset_top = 428.0
+offset_right = 1768.0
+offset_bottom = 847.0
+scale = Vector2(0.157, 0.181)
+texture_normal = SubResource("AtlasTexture_fxypb")
+texture_hover = SubResource("AtlasTexture_psqfg")
+ignore_texture_size = true
+stretch_mode = 5
+script = ExtResource("7_focq1")
+
+[node name="LabelCreditos" type="Label" parent="Creditos" unique_id=1869880165]
+layout_mode = 0
+offset_left = 503.18466
+offset_top = 22.099457
+offset_right = 1165.1847
+offset_bottom = 427.0995
+theme_override_colors/font_color = Color(0.015686275, 0.015686275, 0.015686275, 1)
+theme_override_font_sizes/font_size = 200
+text = "Créditos
+"
+script = ExtResource("17_q01oy")
+radius = 735.0
+letter_spacing = 16.0
+text_color = Color(0.015686275, 0.015686275, 0.015686275, 1)
 
 [node name="PainelSelecao" type="Control" parent="." unique_id=465539301]
 visible = false
@@ -369,4 +412,4 @@ offset_top = -2.0
 offset_right = 1154.0
 offset_bottom = 646.0
 
-[connection signal="pressed" from="Button" to="Button" method="_ao_clicar"]
+[connection signal="pressed" from="Jogar" to="Jogar" method="_ao_clicar"]
