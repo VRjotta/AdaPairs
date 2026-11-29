@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://66crd6ctndps"
+
+[deps]
+
+files=["res://Cópia de AdaPairs - Página1.pt_BR.translation", "res://Cópia de AdaPairs - Página1.en.translation", "res://Cópia de AdaPairs - Página1.es.translation"]
+
+source_file="res://Cópia de AdaPairs - Página1.csv"
+dest_files=["res://Cópia de AdaPairs - Página1.pt_BR.translation", "res://Cópia de AdaPairs - Página1.en.translation", "res://Cópia de AdaPairs - Página1.es.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

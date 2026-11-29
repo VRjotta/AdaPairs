@@ -37,11 +37,10 @@ const TAMANHO_INATIVO: int = 30
 
 @export var quantidade_de_pares: int = 6
 @export var colunas: int = 8
-<<<<<<< HEAD
+
 @export var tempo_memorizacao_fase1: float = 7.0
-=======
-@export var tempo_memorizacao_fase1: float = 10.0
->>>>>>> 0185d64f9e8f47e0b088a4c6d5dbb6ad50914022
+
+
 # @export var tempo_memorizacao_fase2: float = 0.0 # FASE 2
 @export var tempo_erro: float = 1.0
 @export var modo_autonomo: bool = false 
@@ -263,7 +262,8 @@ func _on_carta_mouse_entrou(carta) -> void:
 	if carta.estado != carta.EstadoCarta.RESOLVIDA:
 		return
 	var dados = dados_mulheres.mulheres[carta.valor]
-	resumo_hover.mostrar(carta, dados["nome"], dados.get("resumo", ""))
+	var resumo_traduzido: String = tr(dados.get("resumo", ""))
+	resumo_hover.mostrar(carta, tr(dados["nome"]), resumo_traduzido)
 
 
 func checar_par() -> void:
@@ -355,9 +355,9 @@ func _atualizar_placar() -> void:
 	for i in placar_labels.size():
 		var l: Label = placar_labels[i]
 		if num_jogadores == 1:
-			l.text = "Pontos: %d" % pontuacoes[i]
+			l.text = tr("TEXTO_PONTOS") % pontuacoes[i]
 		else:
-			l.text = "J%d: %d" % [i + 1, pontuacoes[i]]
+			l.text = tr("PLACAR_JOGADOR") % [i + 1, pontuacoes[i]]
 		_aplicar_estilo_jogador(l, i, i == jogador_atual)
 
 
@@ -375,13 +375,11 @@ func _aplicar_estilo_jogador(l: Label, indice: int, ativo: bool) -> void:
 
 
 func _atualizar_turno_label() -> void:
-	# Atualiza o destaque dos placares e o texto "Vez do Jogador X"
 	_atualizar_placar()
 
 	if turno_label:
-		# No singleplayer não faz sentido mostrar de quem é a vez
 		turno_label.visible = num_jogadores > 1
-		turno_label.text = "Vez do Jogador %d" % (jogador_atual + 1)
+		turno_label.text = tr("TURNO_JOGADOR") % (jogador_atual + 1)
 		turno_label.add_theme_color_override(
 			"font_color", CORES_JOGADORES[jogador_atual % CORES_JOGADORES.size()])
 
@@ -399,9 +397,8 @@ func _animar_destaque(indice: int) -> void:
 
 # Monta o texto final: vencedor ou empate, mais o placar
 func _texto_resultado() -> String:
-	# Singleplayer: sem vencedor, só a pontuação
 	if num_jogadores == 1:
-		return "Você Ganhou!\nPontos: %d" % pontuacoes[0]
+		return tr("MSG_VITORIA") % pontuacoes[0]
 
 	var maior: int = pontuacoes.max()
 	var vencedores: Array = []
@@ -409,11 +406,11 @@ func _texto_resultado() -> String:
 		if pontuacoes[i] == maior:
 			vencedores.append(i + 1)
 
-	var titulo := "Empate!"
+	var titulo := tr("VITORIA_EMPATE")
 	if vencedores.size() == 1:
-		titulo = "Jogador %d Ganhou!" % vencedores[0]
+		titulo = tr("VITORIA_MULTI") % vencedores[0]
 
 	var linhas: PackedStringArray = [titulo]
 	for i in num_jogadores:
-		linhas.append("Jogador %d: %d pontos" % [i + 1, pontuacoes[i]])
+		linhas.append(tr("VITORIA_LINHA_PONTOS") % [i + 1, pontuacoes[i]])
 	return "\n".join(linhas)

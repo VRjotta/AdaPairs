@@ -41,9 +41,17 @@ func _exit_tree() -> void:
 	remove_theme_color_override("font_color")
 
 
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED:
+		queue_redraw()
+
+
 func _draw() -> void:
 	if text.is_empty():
 		return
+
+	# Traduz a chave antes de calcular e desenhar as letras
+	var translated_text: String = tr(text)
 
 	var current_font: Font = get_theme_font("font")
 	if not current_font:
@@ -57,8 +65,8 @@ func _draw() -> void:
 	var char_widths: Array[float] = []
 	var total_arc_length: float = 0.0
 
-	for i in range(text.length()):
-		var ch: String = text[i]
+	for i in range(translated_text.length()):
+		var ch: String = translated_text[i]
 		var w: float = current_font.get_string_size(ch, HORIZONTAL_ALIGNMENT_LEFT, -1, current_size).x + letter_spacing
 		char_widths.append(w)
 		total_arc_length += w
@@ -81,8 +89,8 @@ func _draw() -> void:
 	var current_dist: float = 0.0
 
 	# 2. Desenha cada letra acompanhando a inclinação da curva
-	for i in range(text.length()):
-		var ch: String = text[i]
+	for i in range(translated_text.length()):
+		var ch: String = translated_text[i]
 		var w: float = char_widths[i]
 		var char_mid_dist: float = current_dist + (w * 0.5)
 

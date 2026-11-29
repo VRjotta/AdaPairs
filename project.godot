@@ -28,6 +28,10 @@ project/assembly_name="AdaPairs"
 
 theme/custom_font="uid://c6xmfhq81opx8"
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://Cópia de AdaPairs - Página1 2.en.translation", "res://Cópia de AdaPairs - Página1 2.es.translation", "res://Cópia de AdaPairs - Página1 2.pt_BR.translation")
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
