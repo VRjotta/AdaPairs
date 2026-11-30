@@ -19,6 +19,7 @@
 [ext_resource type="Script" uid="uid://b8e2f1oh27lgf" path="res://scenes/menu/label_2p.gd" id="15_kxktu"]
 [ext_resource type="Texture2D" uid="uid://uv5vk6xojuta" path="res://assets/images/Botões/botaoEscuroHightLight.png" id="16_o78rl"]
 [ext_resource type="Texture2D" uid="uid://dc5p01htoqg1o" path="res://assets/images/pergaminho.png" id="21_fxypb"]
+[ext_resource type="Script" uid="uid://pedg05stttxn" path="res://scenes/menu/slider_volume.gd" id="21_q01oy"]
 [ext_resource type="AudioStream" uid="uid://16yyxn7tpwln" path="res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3" id="23_o78rl"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_lexku"]
@@ -297,7 +298,6 @@ label_settings = SubResource("LabelSettings_nalgp")
 script = ExtResource("15_kxktu")
 
 [node name="PainelConfiguracoes" type="Control" parent="." unique_id=1514339389]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -347,6 +347,10 @@ offset_left = 416.0
 offset_top = 201.0
 offset_right = 724.0
 offset_bottom = 314.0
+max_value = 1.0
+step = 0.001
+value = 0.5
+script = ExtResource("21_q01oy")
 
 [node name="AbaIdioma" type="Control" parent="PainelConfiguracoes" unique_id=1082199781]
 anchors_preset = 0

@@ -45,6 +45,10 @@ const TAMANHO_INATIVO: int = 30
 @export var tempo_erro: float = 1.0
 @export var modo_autonomo: bool = false 
 
+# Passagem para a fase 2
+@export_file("*.tscn") var cena_fase2: String = "res://cenas/fase2_1920x1080.tscn"
+@export var tempo_antes_fase2: float = 6.0 # tempo para ler o resultado da fase 1
+
 # Layout do tabuleiro
 @export var espacamento: int = 12         # espaço entre as cartas (px)
 @export var margem_tela: int = 60         # folga nas bordas da tela (px)
@@ -194,6 +198,9 @@ func iniciar_fase(numero: int) -> void:
 		var dados = dados_mulheres.mulheres[id_carta]
 		var nova_carta
 
+		# Guarda a carta para a fase 2 (a repetida do par é ignorada)
+		_registrar_carta_fase2(dados["imagem"])
+
 		if item["tipo"] == "figura":
 			nova_carta = CARD_SCENE.instantiate()
 			grid_container.add_child(nova_carta)
@@ -319,10 +326,34 @@ func _terminar_fase() -> void:
 
 		mens_vitoria_label.show()
 
+	# Guarda os pontos e abre a fase 2
+	DadosJogo.salvar_pontos_fase1(pontuacoes)
+	_ir_para_fase2()
+
+
+# ---------- Passagem para a fase 2 ----------
+
+# "imagem" pode ser uma textura ou o caminho do arquivo
+func _registrar_carta_fase2(imagem) -> void:
+	var textura: Texture2D = load(imagem) if imagem is String else imagem
+	DadosJogo.registrar_carta(textura)
+
+
+func _ir_para_fase2() -> void:
+	var meu_token := _token
+	await get_tree().create_timer(tempo_antes_fase2).timeout
+	if meu_token != _token:
+		return
+	var erro := get_tree().change_scene_to_file(cena_fase2)
+	if erro != OK:
+		push_error("Não foi possível abrir a fase 2: " + cena_fase2)
+
 
 # ---------- Turnos e pontuação ----------
 
 func _resetar_jogo() -> void:
+	# Apaga os dados da partida anterior
+	DadosJogo.iniciar_partida(num_jogadores)
 	pontuacoes.clear()
 	for i in num_jogadores:
 		pontuacoes.append(0)

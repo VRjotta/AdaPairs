@@ -1,0 +1,247 @@
+[gd_scene format=3 uid="uid://obviob7lvpgv"]
+
+[ext_resource type="Script" uid="uid://cp27nxmdc156d" path="res://scripts/fase2/fase2.gd" id="1_h564v"]
+[ext_resource type="Texture2D" uid="uid://bldlkx6jnjd7y" path="res://assets/images/Tabuleiro.png" id="2_kuenn"]
+[ext_resource type="VideoStream" uid="uid://dkbca1kclnxga" path="res://assets/images/fase 2/Livro-fase-2.ogv" id="3_3dqna"]
+[ext_resource type="Texture2D" uid="uid://cyw7t02qu8wym" path="res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png" id="3_ildsr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43iva"]
+atlas = ExtResource("2_kuenn")
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pgsf1"]
+atlas = ExtResource("3_ildsr")
+
+[node name="Fase2" type="Control" unique_id=1337029980 node_paths=PackedStringArray("livro", "area_cartas", "botao_anterior", "botao_proxima", "label_pagina", "painel_quiz", "carta_destaque", "label_nome_mulher", "label_pergunta", "botoes_alternativas", "linha_placar", "label_vez", "label_mensagem", "tela_final", "label_titulo_final", "label_vencedor_1", "label_vencedor_2", "botao_menu", "anim_abertura", "anim_virar_pagina", "anim_acerto", "anim_erro")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("1_h564v")
+livro = NodePath("Livro")
+area_cartas = NodePath("Livro/PaginaEsquerda/AreaCartas")
+botao_anterior = NodePath("Livro/PaginaEsquerda/BotaoAnterior")
+botao_proxima = NodePath("Livro/PaginaEsquerda/BotaoProxima")
+label_pagina = NodePath("Livro/PaginaEsquerda/LabelPagina")
+painel_quiz = NodePath("Livro/PaginaDireita/PainelQuiz")
+carta_destaque = NodePath("Livro/PaginaDireita/PainelQuiz/CartaDestaque")
+label_nome_mulher = NodePath("Livro/PaginaDireita/PainelQuiz/NomeMulher")
+label_pergunta = NodePath("Livro/PaginaDireita/PainelQuiz/Pergunta")
+botoes_alternativas = [NodePath("Livro/PaginaDireita/PainelQuiz/AlternativaA"), NodePath("Livro/PaginaDireita/PainelQuiz/AlternativaB"), NodePath("Livro/PaginaDireita/PainelQuiz/AlternativaC"), NodePath("Livro/PaginaDireita/PainelQuiz/AlternativaD")]
+linha_placar = NodePath("Placar/LinhaPlacar")
+label_vez = NodePath("Placar/LabelVez")
+label_mensagem = NodePath("CamadaEfeitos/Mensagem")
+tela_final = NodePath("TelaFinal")
+label_titulo_final = NodePath("TelaFinal/Centro/Caixa/Titulo")
+label_vencedor_1 = NodePath("TelaFinal/Centro/Caixa/Vencedor1")
+label_vencedor_2 = NodePath("TelaFinal/Centro/Caixa/Vencedor2")
+botao_menu = NodePath("TelaFinal/Centro/Caixa/BotaoMenu")
+anim_abertura = NodePath("VideoStreamPlayer")
+anim_virar_pagina = NodePath("AnimVirarPagina")
+anim_acerto = NodePath("CamadaEfeitos/AnimAcerto")
+anim_erro = NodePath("CamadaEfeitos/AnimErro")
+
+[node name="Fundo" type="TextureRect" parent="." unique_id=1325776023]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("AtlasTexture_43iva")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1642102663]
+layout_mode = 0
+offset_left = 12.0
+offset_top = 65.0
+offset_right = 1932.0
+offset_bottom = 1145.0
+stream = ExtResource("3_3dqna")
+
+[node name="Livro" type="TextureRect" parent="." unique_id=2077639919]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 80.0
+offset_right = 1076.0
+offset_bottom = 640.0
+texture = SubResource("AtlasTexture_pgsf1")
+expand_mode = 1
+
+[node name="PaginaEsquerda" type="Control" parent="Livro" unique_id=638370680]
+anchors_preset = 0
+offset_left = 40.0
+offset_top = 20.0
+offset_right = 480.0
+offset_bottom = 540.0
+
+[node name="AreaCartas" type="Control" parent="Livro/PaginaEsquerda" unique_id=266256946]
+anchors_preset = 0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 420.0
+offset_bottom = 460.0
+
+[node name="BotaoAnterior" type="Button" parent="Livro/PaginaEsquerda" unique_id=1713720644]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 20.0
+offset_top = 475.0
+offset_right = 130.0
+offset_bottom = 511.0
+
+[node name="LabelPagina" type="Label" parent="Livro/PaginaEsquerda" unique_id=783167587]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 140.0
+offset_top = 475.0
+offset_right = 300.0
+offset_bottom = 511.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotaoProxima" type="Button" parent="Livro/PaginaEsquerda" unique_id=1694943201]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 310.0
+offset_top = 475.0
+offset_right = 420.0
+offset_bottom = 511.0
+
+[node name="PaginaDireita" type="Control" parent="Livro" unique_id=1788196214]
+anchors_preset = 0
+offset_left = 520.0
+offset_top = 20.0
+offset_right = 960.0
+offset_bottom = 540.0
+
+[node name="PainelQuiz" type="VBoxContainer" parent="Livro/PaginaDireita" unique_id=2020369443]
+layout_mode = 0
+offset_left = 20.0
+offset_right = 420.0
+offset_bottom = 520.0
+
+[node name="CartaDestaque" type="TextureRect" parent="Livro/PaginaDireita/PainelQuiz" unique_id=1436693696]
+layout_mode = 2
+size_flags_horizontal = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NomeMulher" type="Label" parent="Livro/PaginaDireita/PainelQuiz" unique_id=922942318]
+auto_translate_mode = 2
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Pergunta" type="Label" parent="Livro/PaginaDireita/PainelQuiz" unique_id=1406261300]
+auto_translate_mode = 2
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="AlternativaA" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=1226477454]
+auto_translate_mode = 2
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="AlternativaB" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=617292953]
+auto_translate_mode = 2
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="AlternativaC" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=1596518522]
+auto_translate_mode = 2
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="AlternativaD" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=1457230798]
+auto_translate_mode = 2
+layout_mode = 2
+autowrap_mode = 3
+
+[node name="AnimVirarPagina" type="AnimatedSprite2D" parent="." unique_id=581889544]
+position = Vector2(576, 360)
+
+[node name="Placar" type="VBoxContainer" parent="." unique_id=259613338]
+layout_mode = 0
+anchor_right = 1.0
+offset_top = 4.0
+offset_bottom = 78.0
+
+[node name="LinhaPlacar" type="HBoxContainer" parent="Placar" unique_id=106612993]
+layout_mode = 2
+
+[node name="LabelVez" type="Label" parent="Placar" unique_id=1342454016]
+auto_translate_mode = 2
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CamadaEfeitos" type="Control" parent="." unique_id=654096060]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="AnimAcerto" type="AnimatedSprite2D" parent="CamadaEfeitos" unique_id=815497518]
+position = Vector2(576, 324)
+
+[node name="AnimErro" type="AnimatedSprite2D" parent="CamadaEfeitos" unique_id=1134646932]
+position = Vector2(576, 324)
+
+[node name="Mensagem" type="Label" parent="CamadaEfeitos" unique_id=2128311888]
+auto_translate_mode = 2
+layout_mode = 0
+offset_left = 226.0
+offset_top = 284.0
+offset_right = 926.0
+offset_bottom = 364.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TelaFinal" type="ColorRect" parent="." unique_id=2036456019]
+visible = false
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 0.85)
+
+[node name="Centro" type="CenterContainer" parent="TelaFinal" unique_id=1000851418]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Caixa" type="VBoxContainer" parent="TelaFinal/Centro" unique_id=541619563]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Titulo" type="Label" parent="TelaFinal/Centro/Caixa" unique_id=567046122]
+auto_translate_mode = 2
+layout_mode = 2
+theme_override_font_sizes/font_size = 42
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Vencedor1" type="Label" parent="TelaFinal/Centro/Caixa" unique_id=1442541662]
+auto_translate_mode = 2
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Vencedor2" type="Label" parent="TelaFinal/Centro/Caixa" unique_id=164266697]
+auto_translate_mode = 2
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotaoMenu" type="Button" parent="TelaFinal/Centro/Caixa" unique_id=558018794]
+auto_translate_mode = 2
+layout_mode = 2
+size_flags_horizontal = 4

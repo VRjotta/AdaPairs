@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://chqgpvx4bstlk" path="res://scenes/board/Board (1).gd" id="1_6puts"]
 [ext_resource type="Texture2D" uid="uid://bpeifmth8hw6f" path="res://scenes/board/Fundo_Tabuleiro.png" id="2_4vko3"]
+[ext_resource type="Script" uid="uid://dd25rh2b4omjo" path="res://scenes/board/button.gd" id="3_kmmm1"]
 
 [node name="Board" type="Control" unique_id=1960720660]
 layout_mode = 3
@@ -11,7 +12,9 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6puts")
-colunas = 6
+quantidade_de_pares = 2
+colunas = 2
+tempo_memorizacao_fase1 = 0.0
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=850375436]
 layout_mode = 1
@@ -61,3 +64,14 @@ offset_right = 889.496
 offset_bottom = 564.224
 grow_horizontal = 2
 horizontal_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1755532160]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 1086.0
+offset_top = 585.0
+offset_right = 1152.0
+offset_bottom = 647.0
+script = ExtResource("3_kmmm1")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

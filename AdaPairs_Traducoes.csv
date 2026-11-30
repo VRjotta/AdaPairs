@@ -1,0 +1,176 @@
+keys,pt_BR,en,es
+MENU_JOGAR,Jogar,Play,Jugar
+MENU_CONFIG,Opções,Options,Opciones
+MENU_CREDITOS,Créditos,Credits,Créditos
+CONFIG_IDIOMA,Idioma,Language,Idioma
+CONFIG_AUDIO,Áudio,Audio,Audio
+CONFIG_VOLTAR,Voltar,Back,Volver
+IDIOMA_PT,Português,Portuguese,Portugués
+IDIOMA_EN,Inglês,English,Inglés
+IDIOMA_ES,Espanhol,Español,Español
+MODO_1P,1 Jogador,1 Player,1 Jugador
+MODO_2P,2 Jogadores,2 Players,2 Jugadores
+MSG_VITORIA,Você Ganhou!,You Won!,¡Ganaste!
+TEXTO_ERRO,Erro -10,Miss -10,Error -10
+TEXTO_ACERTO,Acerto +100,Match +100,Acierto +100
+TEXTO_PONTOS,Pontos: %d,Score: %d,Puntos: %d
+PLACAR_JOGADOR,J%d: %d,P%d: %d,J%d: %d
+BIO_GRACE_HOPPER,"Criou o primeiro compilador da história (A-0) em 1952 e desenvolveu o Flow-Matic, base do COBOL. Foi contra-almirante da Marinha dos EUA e popularizou o termo 'bug' após encontrar uma mariposa presa nos relés do computador Mark II.","Created the first compiler in history (A-0) in 1952 and developed Flow-Matic, the basis of COBOL. She was a rear admiral in the U.S. Navy and popularized the term 'bug' after finding a moth stuck in the relays of the Mark II computer.","Creó el primer compilador de la historia (A-0) en 1952 y desarrolló Flow-Matic, base de COBOL. Fue contraalmirante de la Marina de EE. UU. y popularizó el término 'bug' tras encontrar una polilla atrapada en los relés de la computadora Mark II."
+BIO_SOPHIE_WILSON,"Cientista da computação britânica que concebeu a arquitetura do conjunto de instruções original do processador ARM em 1983, base dos chips de baixo consumo de quase todos os smartphones do mundo.","British computer scientist who designed the original instruction set architecture of the ARM processor in 1983, the basis of the low-power chips in almost every smartphone in the world.","Científica de la computación británica que concibió la arquitectura del conjunto de instrucciones original del procesador ARM en 1983, base de los chips de bajo consumo de casi todos los smartphones del mundo."
+BIO_ADA_LOVELACE,Pioneira da programação: escreveu em 1843 o primeiro algoritmo processável por uma máquina (a Máquina Analítica de Charles Babbage) e antecipou a computação moderna ao perceber que máquinas poderiam manipular símbolos além de números.,Programming pioneer: in 1843 she wrote the first algorithm processable by a machine (Charles Babbage's Analytical Engine) and anticipated modern computing by realizing that machines could manipulate symbols beyond numbers.,Pionera de la programación: escribió en 1843 el primer algoritmo procesable por una máquina (la Máquina Analítica de Charles Babbage) y se anticipó a la computación moderna al percibir que las máquinas podían manipular símbolos más allá de los números.
+BIO_LYNN_CONWAY,"Revolucionou o design de circuitos integrados com a metodologia Mead-Conway (VLSI) e desenvolveu na IBM o escalonamento dinâmico de instruções, conceito central dos processadores superescalares modernos.","Revolutionized integrated circuit design with the Mead-Conway methodology (VLSI) and developed dynamic instruction scheduling at IBM, a central concept of modern superscalar processors.","Revolucionó el diseño de circuitos integrados con la metodología Mead-Conway (VLSI) y desarrolló en IBM la planificación dinámica de instrucciones, concepto central de los procesadores superescalares modernos."
+BIO_ADELE_GOLDBERG,"Pesquisadora da Xerox PARC e líder da criação do Smalltalk-80 e das interfaces gráficas WIMP (janelas, menus, ponteiros). Demonstrou pessoalmente essa tecnologia para Steve Jobs, inspirando a interface do Macintosh.","Xerox PARC researcher and leader in the creation of Smalltalk-80 and WIMP graphical interfaces (windows, menus, pointers). She personally demonstrated this technology to Steve Jobs, inspiring the Macintosh interface.","Investigadora de Xerox PARC y líder en la creación de Smalltalk-80 y de las interfaces gráficas WIMP (ventanas, menús, punteros). Demostró personalmente esta tecnología a Steve Jobs, inspirando la interfaz del Macintosh."
+BIO_JOY_BUOLAMWINI,"Fundadora da Algorithmic Justice League e pesquisadora do MIT Media Lab. Expôs os vieses em sistemas de reconhecimento facial com o estudo Gender Shades, influenciando regulações e pausas de uso em big techs.","Founder of the Algorithmic Justice League and researcher at the MIT Media Lab. She exposed biases in facial recognition systems with the Gender Shades study, influencing regulations and pauses in use at big tech companies.","Fundadora de la Algorithmic Justice League e investigadora del MIT Media Lab. Expuso los sesgos en los sistemas de reconocimiento facial con el estudio Gender Shades, influyendo en regulaciones y pausas de uso en las grandes tecnológicas."
+BIO_RADIA_PERLMAN,"Desenvolveu o protocolo Spanning Tree (STP), essencial para evitar loops e viabilizar a expansão das redes Ethernet e da Internet moderna. Também criou o TORTIS para ensinar programação a crianças.","Developed the Spanning Tree Protocol (STP), essential for preventing loops and enabling the expansion of Ethernet networks and the modern Internet. She also created TORTIS to teach programming to children.","Desarrolló el protocolo Spanning Tree (STP), esencial para evitar bucles y hacer posible la expansión de las redes Ethernet y de la Internet moderna. También creó TORTIS para enseñar programación a niños."
+BIO_SHAFI_GOLDWASSER,Co-inventora das Provas de Conhecimento Zero (ZKP) e da criptografia probabilística de chave pública. Vencedora de dois Prêmios Gödel e do Prêmio Turing de 2012 pelas bases teóricas de segurança criptográfica.,Co-inventor of Zero-Knowledge Proofs (ZKP) and of probabilistic public-key cryptography. Winner of two Gödel Prizes and the 2012 Turing Award for the theoretical foundations of cryptographic security.,Coinventora de las Pruebas de Conocimiento Cero (ZKP) y de la criptografía probabilística de clave pública. Ganadora de dos Premios Gödel y del Premio Turing de 2012 por las bases teóricas de la seguridad criptográfica.
+BIO_ANITA_BORG,"Especialista em tolerância a falhas e memória compartilhada. Grande ativista pela diversidade, fundou a comunidade digital pioneira Systers e o Grace Hopper Celebration of Women in Computing.","Specialist in fault tolerance and shared memory. A great diversity activist, she founded the pioneering digital community Systers and the Grace Hopper Celebration of Women in Computing.","Especialista en tolerancia a fallos y memoria compartida. Gran activista por la diversidad, fundó la comunidad digital pionera Systers y la Grace Hopper Celebration of Women in Computing."
+BIO_TIMNIT_GEBRU,Pesquisadora de ética em IA e fundadora da DAIR. Co-autora dos estudos Gender Shades (revelando viés racial/de gênero em reconhecimento facial) e Stochastic Parrots (riscos de modelos massivos de linguagem).,AI ethics researcher and founder of DAIR. Co-author of the Gender Shades studies (revealing racial/gender bias in facial recognition) and Stochastic Parrots (risks of massive language models).,Investigadora de ética en IA y fundadora de DAIR. Coautora de los estudios Gender Shades (que revelan sesgo racial y de género en el reconocimiento facial) y Stochastic Parrots (riesgos de los modelos masivos de lenguaje).
+BIO_CAROL_SHAW,"Primeira designer e programadora feminina de videogames comerciais, trabalhando na Atari e na Activision. Projetou e programou o aclamado jogo River Raid (1982) no Atari 2600, gerando mapas procedurais em apenas 4 KB de ROM.","First female commercial videogame designer and programmer, working at Atari and Activision. She designed and programmed the acclaimed game River Raid (1982) on the Atari 2600, generating procedural maps in only 4 KB of ROM.","Primera diseñadora y programadora de videojuegos comerciales, trabajó en Atari y Activision. Diseñó y programó el aclamado juego River Raid (1982) en el Atari 2600, generando mapas procedurales en solo 4 KB de ROM."
+BIO_FEI_FEI_LI,"Liderou a construção do ImageNet, a base massiva com mais de 14 milhões de imagens rotuladas que catalisou a revolução do Deep Learning e da visão computacional contemporânea. Co-diretora do Stanford HAI.","Led the construction of ImageNet, the massive dataset of over 14 million labeled images that catalyzed the Deep Learning revolution and contemporary computer vision. Co-director of Stanford HAI.","Lideró la construcción de ImageNet, la base masiva con más de 14 millones de imágenes etiquetadas que catalizó la revolución del Deep Learning y la visión computacional contemporánea. Codirectora de Stanford HAI."
+BIO_MARGARET_HAMILTON,Diretora de engenharia de software do MIT responsável pelo código do computador de bordo das missões Apollo. Popularizou o termo 'Engenharia de Software' e desenvolveu rotinas assíncronas que salvaram o pouso da Apollo 11.,Software engineering director at MIT responsible for the onboard computer code of the Apollo missions. She popularized the term 'Software Engineering' and developed asynchronous routines that saved the Apollo 11 landing.,"Directora de ingeniería de software del MIT, responsable del código de la computadora de a bordo de las misiones Apolo. Popularizó el término 'Ingeniería de Software' y desarrolló rutinas asíncronas que salvaron el alunizaje del Apolo 11."
+BIO_KAREN_SPARCK_JONES,"Cientista da computação britânica criadora do conceito de IDF (Inverse Document Frequency), pilar fundamental dos mecanismos de busca e NLP. Defendeu a presença feminina com a frase: 'Computação é importante demais para ser deixada apenas para os homens'.","British computer scientist who created the concept of IDF (Inverse Document Frequency), a fundamental pillar of search engines and NLP. She advocated for women's presence with the phrase: 'Computing is too important to be left to men.'","Científica de la computación británica creadora del concepto de IDF (Inverse Document Frequency), pilar fundamental de los motores de búsqueda y del PLN. Defendió la presencia femenina con la frase: 'La computación es demasiado importante para dejarla solo en manos de los hombres'."
+BIO_SUSAN_KARE,"Designer visual pioneira da Apple responsável pelos ícones clássicos, fontes (como Chicago e Geneva) e metáforas visuais do primeiro Macintosh em 1984, incluindo a lixeira, a tecla Command e a ferramenta balde de tinta.","Pioneering Apple visual designer responsible for the classic icons, fonts (such as Chicago and Geneva) and visual metaphors of the first Macintosh in 1984, including the trash can, the Command key and the paint bucket tool.","Diseñadora visual pionera de Apple, responsable de los íconos clásicos, las tipografías (como Chicago y Geneva) y las metáforas visuales del primer Macintosh en 1984, incluyendo la papelera, la tecla Command y la herramienta cubo de pintura."
+BIO_EDITH_RANZINI,"Pioneira da computação brasileira formada pela Poli-USP, participou da construção do 'Patinho Feio' (1972), o primeiro computador desenvolvido no Brasil, e formou gerações de engenheiros na USP e PUC-SP.","Pioneer of Brazilian computing, trained at Poli-USP. She took part in building the 'Patinho Feio' (1972), the first computer developed in Brazil, and trained generations of engineers at USP and PUC-SP.","Pionera de la computación brasileña formada en la Poli-USP. Participó en la construcción del 'Patinho Feio' (1972), el primer computador desarrollado en Brasil, y formó generaciones de ingenieros en la USP y la PUC-SP."
+BIO_FRANCES_ALLEN,"Pioneira na otimização de compiladores, computação paralela e fluxo de controle na IBM. Tornou-se em 2006 a primeira mulher a receber o prestigiado Prêmio Turing (Nobel da computação).","Pioneer in compiler optimization, parallel computing and control flow at IBM. In 2006 she became the first woman to receive the prestigious Turing Award (the Nobel Prize of computing).","Pionera en la optimización de compiladores, la computación paralela y el flujo de control en IBM. En 2006 se convirtió en la primera mujer en recibir el prestigioso Premio Turing (el Nobel de la computación)."
+BIO_BARBARA_LISKOV,"Criou o Princípio de Substituição de Liskov (o 'L' do SOLID), desenvolveu a linguagem CLU e avanços em algoritmos de consenso tolerantes a falhas bizantinas. Vencedora do Prêmio Turing em 2008.","Created the Liskov Substitution Principle (the 'L' in SOLID), developed the CLU language and advances in consensus algorithms tolerant to Byzantine faults. Winner of the Turing Award in 2008.","Creó el Principio de Sustitución de Liskov (la 'L' de SOLID), desarrolló el lenguaje CLU y avances en algoritmos de consenso tolerantes a fallos bizantinos. Ganadora del Premio Turing en 2008."
+BIO_MARY_KENNETH_KELLER,Freira e educadora que se tornou em 1965 a primeira mulher nos EUA a obter um doutorado em Ciência da Computação. Participou do desenvolvimento da linguagem BASIC no Dartmouth College.,Nun and educator who in 1965 became the first woman in the U.S. to earn a PhD in Computer Science. She took part in the development of the BASIC language at Dartmouth College.,Monja y educadora que en 1965 se convirtió en la primera mujer en EE. UU. en obtener un doctorado en Ciencias de la Computación. Participó en el desarrollo del lenguaje BASIC en el Dartmouth College.
+BIO_JEAN_SAMMET,"Criou a linguagem FORMAC para computação algébrica simbólica, participou do comitê original que projetou o COBOL e foi a primeira mulher a presidir a ACM (Association for Computing Machinery).","Created the FORMAC language for symbolic algebraic computation, took part in the original committee that designed COBOL, and was the first woman to serve as president of the ACM (Association for Computing Machinery).","Creó el lenguaje FORMAC para computación algebraica simbólica, participó en el comité original que diseñó COBOL y fue la primera mujer en presidir la ACM (Association for Computing Machinery)."
+BIO_ELIZABETH_FEINLER,"Diretora do Centro de Informações de Rede (NIC) da ARPANET entre 1972 e 1989. Sua equipe criou e administrou os primeiros registros de domínios, serviço Whois e o modelo de TLDs (.com, .org, .gov).","Director of the ARPANET Network Information Center (NIC) from 1972 to 1989. Her team created and managed the first domain registries, the Whois service and the TLD model (.com, .org, .gov).","Directora del Centro de Información de Red (NIC) de ARPANET entre 1972 y 1989. Su equipo creó y administró los primeros registros de dominios, el servicio Whois y el modelo de TLD (.com, .org, .gov)."
+BIO_MARCELA_ALVES_PEREIRA,"Graduada em Ciência da Computação pela UESB (2010) e professora no IFBA. Atua no ensino de Programação Orientada a Objetos, Redes e Arquitetura de Computadores, com experiência em Linguagens de Programação e Robótica Educacional.","Graduated in Computer Science from UESB (2010) and professor at IFBA. She teaches Object-Oriented Programming, Networks and Computer Architecture, with experience in Programming Languages and Educational Robotics.","Graduada en Ciencias de la Computación por la UESB (2010) y profesora en el IFBA. Enseña Programación Orientada a Objetos, Redes y Arquitectura de Computadores, con experiencia en Lenguajes de Programación y Robótica Educativa."
+TURNO_JOGADOR,Vez do Jogador %d,Player %d's Turn,Turno del jugador %d
+VITORIA_EMPATE,Empate!,Draw!,¡Empate!
+VITORIA_MULTI,Jogador %d Ganhou!,Player %d Won!,¡Jugador %d ganó!
+VITORIA_LINHA_PONTOS,Jogador %d: %d pontos,Player %d: %d points,Jugador %d: %d puntos
+TEXTO_NOME_JOGADOR,Jogador %d,Player %d,Jugador %d
+TEXTO_PLACAR,"%s
+Fase 1: %d  |  Fase 2: %d","%s
+Phase 1: %d  |  Phase 2: %d","%s
+Fase 1: %d  |  Fase 2: %d"
+TEXTO_VEZ,Vez de: %s,Turn: %s,Turno de: %s
+TEXTO_PAGINA,Página %d de %d,Page %d of %d,Página %d de %d
+BOTAO_PAGINA_ANTERIOR,Anterior,Previous,Anterior
+BOTAO_PROXIMA_PAGINA,Próxima,Next,Siguiente
+MSG_ESCOLHA_CARTA,Escolha uma carta.,Choose a card.,Elige una carta.
+MSG_PROXIMO_JOGADOR,Próximo jogador: %s,Next player: %s,Siguiente jugador: %s
+TITULO_FIM_DE_JOGO,Fim de jogo!,Game Over!,¡Fin del juego!
+MSG_VITORIA_SOLO,"Vencedor: %s
+Fase 1: %d pontos  |  Fase 2: %d pontos","Winner: %s
+Phase 1: %d points  |  Phase 2: %d points","Ganador: %s
+Fase 1: %d puntos  |  Fase 2: %d puntos"
+MSG_VITORIA_GERAL,Vencedor: %s,Winner: %s,Ganador: %s
+MSG_EMPATE_GERAL,Empate entre: %s,Draw between: %s,Empate entre: %s
+MSG_VENCEDOR_FASE1,Vencedor da Fase 1: %s (%d pontos),Phase 1 Winner: %s (%d points),Ganador de la Fase 1: %s (%d puntos)
+MSG_EMPATE_FASE1,Empate na Fase 1: %s (%d pontos),Phase 1 Draw: %s (%d points),Empate en la Fase 1: %s (%d puntos)
+MSG_VENCEDOR_FASE2,Vencedor da Fase 2: %s (%d pontos),Phase 2 Winner: %s (%d points),Ganador de la Fase 2: %s (%d puntos)
+MSG_EMPATE_FASE2,Empate na Fase 2: %s (%d pontos),Phase 2 Draw: %s (%d points),Empate en la Fase 2: %s (%d puntos)
+BOTAO_VOLTAR_MENU,Voltar ao menu,Back to Menu,Volver al menú
+QUIZ_ADA_LOVELACE_PERGUNTA,Qual foi o marco histórico alcançado por Ada Lovelace em 1843?,What historic milestone did Ada Lovelace achieve in 1843?,¿Cuál fue el hito histórico alcanzado por Ada Lovelace en 1843?
+QUIZ_ADA_LOVELACE_ALT_1,Criou o primeiro compilador da história,Created the first compiler in history,Creó el primer compilador de la historia
+QUIZ_ADA_LOVELACE_ALT_2,Escreveu o primeiro algoritmo processável por uma máquina (Máquina Analítica),Wrote the first algorithm processable by a machine (Analytical Engine),Escribió el primer algoritmo procesable por una máquina (Máquina Analítica)
+QUIZ_ADA_LOVELACE_ALT_3,Desenvolveu a linguagem COBOL,Developed the COBOL language,Desarrolló el lenguaje COBOL
+QUIZ_ADA_LOVELACE_ALT_4,Construiu o primeiro computador brasileiro,Built the first Brazilian computer,Construyó el primer computador brasileño
+QUIZ_GRACE_HOPPER_PERGUNTA,"Além de criar o primeiro compilador (A-0), qual termo da computação Grace Hopper ajudou a popularizar?","Besides creating the first compiler (A-0), which computing term did Grace Hopper help popularize?","Además de crear el primer compilador (A-0), ¿qué término de la computación ayudó a popularizar Grace Hopper?"
+QUIZ_GRACE_HOPPER_ALT_1,Bug,Bug,Bug
+QUIZ_GRACE_HOPPER_ALT_2,Engenharia de Software,Software Engineering,Ingeniería de Software
+QUIZ_GRACE_HOPPER_ALT_3,Deep Learning,Deep Learning,Deep Learning
+QUIZ_GRACE_HOPPER_ALT_4,Algoritmo,Algorithm,Algoritmo
+QUIZ_MARGARET_HAMILTON_PERGUNTA,Qual foi a contribuição decisiva de Margaret Hamilton para o sucesso do pouso da Apollo 11?,What was Margaret Hamilton's decisive contribution to the success of the Apollo 11 landing?,¿Cuál fue la contribución decisiva de Margaret Hamilton para el éxito del alunizaje del Apolo 11?
+QUIZ_MARGARET_HAMILTON_ALT_1,Projetou o hardware do computador de bordo,Designed the onboard computer hardware,Diseñó el hardware de la computadora de a bordo
+QUIZ_MARGARET_HAMILTON_ALT_2,Criou o protocolo de comunicação via satélite,Created the satellite communication protocol,Creó el protocolo de comunicación vía satélite
+QUIZ_MARGARET_HAMILTON_ALT_3,Desenvolveu rotinas assíncronas no código do computador de bordo,Developed asynchronous routines in the onboard computer code,Desarrolló rutinas asíncronas en el código de la computadora de a bordo
+QUIZ_MARGARET_HAMILTON_ALT_4,Desenhou a interface gráfica dos painéis da nave,Designed the graphical interface of the spacecraft panels,Diseñó la interfaz gráfica de los paneles de la nave
+QUIZ_RADIA_PERLMAN_PERGUNTA,"Para que serve o protocolo Spanning Tree (STP), desenvolvido por Radia Perlman?","What is the purpose of the Spanning Tree Protocol (STP), developed by Radia Perlman?","¿Para qué sirve el protocolo Spanning Tree (STP), desarrollado por Radia Perlman?"
+QUIZ_RADIA_PERLMAN_ALT_1,Comprimir imagens para treinamento de IA,Compress images for AI training,Comprimir imágenes para entrenamiento de IA
+QUIZ_RADIA_PERLMAN_ALT_2,Criptografar senhas em servidores web,Encrypt passwords on web servers,Cifrar contraseñas en servidores web
+QUIZ_RADIA_PERLMAN_ALT_3,Otimizar compiladores de linguagens paralelas,Optimize compilers for parallel languages,Optimizar compiladores de lenguajes paralelos
+QUIZ_RADIA_PERLMAN_ALT_4,Evitar loops e viabilizar a expansão das redes Ethernet e da Internet,Prevent loops and enable the expansion of Ethernet networks and the Internet,Evitar bucles y hacer posible la expansión de las redes Ethernet y de Internet
+QUIZ_KAREN_SPARCK_JONES_PERGUNTA,Qual conceito fundamental para mecanismos de busca e NLP foi criado por Karen Spärck Jones?,Which fundamental concept for search engines and NLP was created by Karen Spärck Jones?,¿Qué concepto fundamental para motores de búsqueda y PLN fue creado por Karen Spärck Jones?
+QUIZ_KAREN_SPARCK_JONES_ALT_1,IDF (Inverse Document Frequency),IDF (Inverse Document Frequency),IDF (Inverse Document Frequency)
+QUIZ_KAREN_SPARCK_JONES_ALT_2,Provas de Conhecimento Zero (ZKP),Zero-Knowledge Proofs (ZKP),Pruebas de Conocimiento Cero (ZKP)
+QUIZ_KAREN_SPARCK_JONES_ALT_3,Arquitetura ARM,ARM Architecture,Arquitectura ARM
+QUIZ_KAREN_SPARCK_JONES_ALT_4,Princípio de Substituição (SOLID),Substitution Principle (SOLID),Principio de Sustitución (SOLID)
+QUIZ_SUSAN_KARE_PERGUNTA,Qual foi o papel de Susan Kare no lançamento do primeiro Macintosh em 1984?,What was Susan Kare's role in the launch of the first Macintosh in 1984?,¿Cuál fue el papel de Susan Kare en el lanzamiento del primer Macintosh en 1984?
+QUIZ_SUSAN_KARE_ALT_1,Programou o sistema operacional do computador,Programmed the computer's operating system,Programó el sistema operativo de la computadora
+QUIZ_SUSAN_KARE_ALT_2,"Criou os ícones clássicos, fontes e metáforas visuais, como a lixeira e a tecla Command","Created the classic icons, fonts, and visual metaphors, such as the trash can and the Command key","Creó los íconos clásicos, tipografías y metáforas visuales, como la papelera y la tecla Command"
+QUIZ_SUSAN_KARE_ALT_3,Projetou o processador de baixo consumo do aparelho,Designed the device's low-power processor,Diseñó el procesador de bajo consumo del dispositivo
+QUIZ_SUSAN_KARE_ALT_4,Desenvolveu o primeiro jogo comercial do Macintosh,Developed the first commercial Macintosh game,Desarrolló el primer juego comercial del Macintosh
+QUIZ_CAROL_SHAW_PERGUNTA,Qual aclamado jogo do Atari 2600 foi projetado e programado por Carol Shaw em apenas 4 KB de ROM?,Which acclaimed Atari 2600 game was designed and programmed by Carol Shaw in only 4 KB of ROM?,¿Qué aclamado juego de Atari 2600 fue diseñado y programado por Carol Shaw en solo 4 KB de ROM?
+QUIZ_CAROL_SHAW_ALT_1,Pac-Man,Pac-Man,Pac-Man
+QUIZ_CAROL_SHAW_ALT_2,Space Invaders,Space Invaders,Space Invaders
+QUIZ_CAROL_SHAW_ALT_3,River Raid,River Raid,River Raid
+QUIZ_CAROL_SHAW_ALT_4,Pong,Pong,Pong
+QUIZ_EDITH_RANZINI_PERGUNTA,Edith Ranzini participou da construção de qual marco histórico da computação brasileira em 1972?,Edith Ranzini took part in building which historic milestone of Brazilian computing in 1972?,¿En la construcción de qué hito histórico de la computación brasileña participó Edith Ranzini en 1972?
+QUIZ_EDITH_RANZINI_ALT_1,O primeiro satélite brasileiro,The first Brazilian satellite,El primer satélite brasileño
+QUIZ_EDITH_RANZINI_ALT_2,O primeiro provedor de internet do país,The country's first internet provider,El primer proveedor de internet del país
+QUIZ_EDITH_RANZINI_ALT_3,A primeira linguagem de programação brasileira,The first Brazilian programming language,El primer lenguaje de programación brasileño
+QUIZ_EDITH_RANZINI_ALT_4,"O 'Patinho Feio', primeiro computador desenvolvido no Brasil","The 'Patinho Feio', the first computer developed in Brazil","El 'Patinho Feio', primer computador desarrollado en Brasil"
+QUIZ_FRANCES_ALLEN_PERGUNTA,Qual feito histórico Frances Allen alcançou em 2006 por seu trabalho em otimização de compiladores na IBM?,What historic achievement did Frances Allen reach in 2006 for her work on compiler optimization at IBM?,¿Qué logro histórico alcanzó Frances Allen en 2006 por su trabajo en optimización de compiladores en IBM?
+QUIZ_FRANCES_ALLEN_ALT_1,Tornou-se a primeira mulher a receber o Prêmio Turing,Became the first woman to receive the Turing Award,Se convirtió en la primera mujer en recibir el Premio Turing
+QUIZ_FRANCES_ALLEN_ALT_2,Fundou a Association for Computing Machinery (ACM),Founded the Association for Computing Machinery (ACM),Fundó la Association for Computing Machinery (ACM)
+QUIZ_FRANCES_ALLEN_ALT_3,Criou a linguagem de programação BASIC,Created the BASIC programming language,Creó el lenguaje de programación BASIC
+QUIZ_FRANCES_ALLEN_ALT_4,Liderou a criação do banco de dados ImageNet,Led the creation of the ImageNet database,Lideró la creación de la base de datos ImageNet
+QUIZ_BARBARA_LISKOV_PERGUNTA,Qual princípio famoso da engenharia de software leva o nome de Barbara Liskov?,Which famous software engineering principle is named after Barbara Liskov?,¿Qué famoso principio de la ingeniería de software lleva el nombre de Barbara Liskov?
+QUIZ_BARBARA_LISKOV_ALT_1,Princípio da Inversão de Dependência,Dependency Inversion Principle,Principio de Inversión de Dependencias
+QUIZ_BARBARA_LISKOV_ALT_2,Princípio de Substituição de Liskov (o 'L' do SOLID),Liskov Substitution Principle (the 'L' in SOLID),Principio de Sustitución de Liskov (la 'L' de SOLID)
+QUIZ_BARBARA_LISKOV_ALT_3,Princípio da Responsabilidade Única,Single Responsibility Principle,Principio de Responsabilidad Única
+QUIZ_BARBARA_LISKOV_ALT_4,Princípio da Segregação de Interfaces,Interface Segregation Principle,Principio de Segregación de Interfaces
+QUIZ_ADELE_GOLDBERG_PERGUNTA,Qual tecnologia liderada por Adele Goldberg na Xerox PARC inspirou a interface do Macintosh após ser demonstrada a Steve Jobs?,Which technology led by Adele Goldberg at Xerox PARC inspired the Macintosh interface after being demonstrated to Steve Jobs?,¿Qué tecnología liderada por Adele Goldberg en Xerox PARC inspiró la interfaz del Macintosh tras ser demostrada a Steve Jobs?
+QUIZ_ADELE_GOLDBERG_ALT_1,A linguagem COBOL e seus compiladores,The COBOL language and its compilers,El lenguaje COBOL y sus compiladores
+QUIZ_ADELE_GOLDBERG_ALT_2,O protocolo Spanning Tree (STP),The Spanning Tree Protocol (STP),El protocolo Spanning Tree (STP)
+QUIZ_ADELE_GOLDBERG_ALT_3,"O Smalltalk-80 e as interfaces gráficas WIMP (janelas, menus, ponteiros)","Smalltalk-80 and WIMP graphical interfaces (windows, menus, pointers)","Smalltalk-80 y las interfaces gráficas WIMP (ventanas, menús, punteros)"
+QUIZ_ADELE_GOLDBERG_ALT_4,A arquitetura de processadores ARM,The ARM processor architecture,La arquitectura de procesadores ARM
+QUIZ_MARY_KENNETH_KELLER_PERGUNTA,"Além de ser a primeira mulher nos EUA a obter um doutorado em Ciência da Computação, Mary Kenneth Keller participou do desenvolvimento de qual linguagem?","Besides being the first woman in the U.S. to earn a PhD in Computer Science, Mary Kenneth Keller participated in developing which language?","Además de ser la primera mujer en EE. UU. en obtener un doctorado en Ciencias de la Computación, ¿en el desarrollo de qué lenguaje participó Mary Kenneth Keller?"
+QUIZ_MARY_KENNETH_KELLER_ALT_1,Python,Python,Python
+QUIZ_MARY_KENNETH_KELLER_ALT_2,Smalltalk,Smalltalk,Smalltalk
+QUIZ_MARY_KENNETH_KELLER_ALT_3,FORMAC,FORMAC,FORMAC
+QUIZ_MARY_KENNETH_KELLER_ALT_4,BASIC,BASIC,BASIC
+QUIZ_JEAN_SAMMET_PERGUNTA,Qual linguagem voltada para computação algébrica simbólica foi criada por Jean E. Sammet?,Which language for symbolic algebraic computation was created by Jean E. Sammet?,¿Qué lenguaje orientado a la computación algebraica simbólica fue creado por Jean E. Sammet?
+QUIZ_JEAN_SAMMET_ALT_1,FORMAC,FORMAC,FORMAC
+QUIZ_JEAN_SAMMET_ALT_2,CLU,CLU,CLU
+QUIZ_JEAN_SAMMET_ALT_3,Flow-Matic,Flow-Matic,Flow-Matic
+QUIZ_JEAN_SAMMET_ALT_4,TORTIS,TORTIS,TORTIS
+QUIZ_SOPHIE_WILSON_PERGUNTA,"A arquitetura original de qual processador, presente em quase todos os smartphones modernos, foi concebida por Sophie Wilson?","The original architecture of which processor, found in almost all modern smartphones, was designed by Sophie Wilson?","¿La arquitectura original de qué procesador, presente en casi todos los smartphones modernos, fue concebida por Sophie Wilson?"
+QUIZ_SOPHIE_WILSON_ALT_1,x86,x86,x86
+QUIZ_SOPHIE_WILSON_ALT_2,ARM,ARM,ARM
+QUIZ_SOPHIE_WILSON_ALT_3,Pentium,Pentium,Pentium
+QUIZ_SOPHIE_WILSON_ALT_4,RISC-V,RISC-V,RISC-V
+QUIZ_FEI_FEI_LI_PERGUNTA,"Qual base massiva de imagens rotuladas, liderada por Fei-Fei Li, catalisou a revolução do Deep Learning?","Which massive labeled image dataset, led by Fei-Fei Li, catalyzed the Deep Learning revolution?","¿Qué base masiva de imágenes etiquetadas, liderada por Fei-Fei Li, catalizó la revolución del Deep Learning?"
+QUIZ_FEI_FEI_LI_ALT_1,Gender Shades,Gender Shades,Gender Shades
+QUIZ_FEI_FEI_LI_ALT_2,Stochastic Parrots,Stochastic Parrots,Stochastic Parrots
+QUIZ_FEI_FEI_LI_ALT_3,ImageNet,ImageNet,ImageNet
+QUIZ_FEI_FEI_LI_ALT_4,Whois,Whois,Whois
+QUIZ_TIMNIT_GEBRU_PERGUNTA,"Timnit Gebru é co-autora do estudo 'Stochastic Parrots', que analisa os riscos de qual tecnologia?","Timnit Gebru is co-author of the 'Stochastic Parrots' study, which analyzes the risks of which technology?","Timnit Gebru es coautora del estudio 'Stochastic Parrots', que analiza los riesgos de ¿qué tecnología?"
+QUIZ_TIMNIT_GEBRU_ALT_1,Redes Ethernet de alta velocidade,High-speed Ethernet networks,Redes Ethernet de alta velocidad
+QUIZ_TIMNIT_GEBRU_ALT_2,Processadores superescalares,Superscalar processors,Procesadores superescalares
+QUIZ_TIMNIT_GEBRU_ALT_3,Sistemas de criptografia probabilística,Probabilistic cryptography systems,Sistemas de criptografía probabilística
+QUIZ_TIMNIT_GEBRU_ALT_4,Modelos massivos de linguagem,Massive language models,Modelos masivos de lenguaje
+QUIZ_LYNN_CONWAY_PERGUNTA,Qual metodologia revolucionou o design de circuitos integrados e leva o nome de Lynn Conway?,Which methodology revolutionized integrated circuit design and bears Lynn Conway's name?,¿Qué metodología revolucionó el diseño de circuitos integrados y lleva el nombre de Lynn Conway?
+QUIZ_LYNN_CONWAY_ALT_1,Metodologia Mead-Conway (VLSI),Mead-Conway Methodology (VLSI),Metodología Mead-Conway (VLSI)
+QUIZ_LYNN_CONWAY_ALT_2,Metodologia Ágil,Agile Methodology,Metodología Ágil
+QUIZ_LYNN_CONWAY_ALT_3,Metodologia WIMP,WIMP Methodology,Metodología WIMP
+QUIZ_LYNN_CONWAY_ALT_4,Metodologia SOLID,SOLID Methodology,Metodología SOLID
+QUIZ_SHAFI_GOLDWASSER_PERGUNTA,Shafi Goldwasser venceu o Prêmio Turing de 2012 por suas contribuições em qual área da computação?,Shafi Goldwasser won the 2012 Turing Award for her contributions to which area of computing?,Shafi Goldwasser ganó el Premio Turing de 2012 por sus contribuciones en ¿qué área de la computación?
+QUIZ_SHAFI_GOLDWASSER_ALT_1,Design de videogames comerciais,Commercial video game design,Diseño de videojuegos comerciales
+QUIZ_SHAFI_GOLDWASSER_ALT_2,"Segurança criptográfica, incluindo as Provas de Conhecimento Zero (ZKP)","Cryptographic security, including Zero-Knowledge Proofs (ZKP)","Seguridad criptográfica, incluyendo las Pruebas de Conocimiento Cero (ZKP)"
+QUIZ_SHAFI_GOLDWASSER_ALT_3,Robótica educacional,Educational robotics,Robótica educativa
+QUIZ_SHAFI_GOLDWASSER_ALT_4,Interfaces gráficas para computadores pessoais,Graphical interfaces for personal computers,Interfaces gráficas para computadoras personales
+QUIZ_ANITA_BORG_PERGUNTA,Quais iniciativas de diversidade na tecnologia foram fundadas por Anita Borg?,Which diversity in tech initiatives were founded by Anita Borg?,¿Qué iniciativas de diversidad en la tecnología fueron fundadas por Anita Borg?
+QUIZ_ANITA_BORG_ALT_1,A Algorithmic Justice League e o Stanford HAI,The Algorithmic Justice League and Stanford HAI,La Algorithmic Justice League y Stanford HAI
+QUIZ_ANITA_BORG_ALT_2,O instituto DAIR e o projeto TORTIS,The DAIR institute and the TORTIS project,El instituto DAIR y el proyecto TORTIS
+QUIZ_ANITA_BORG_ALT_3,A comunidade Systers e o Grace Hopper Celebration,The Systers community and the Grace Hopper Celebration,La comunidad Systers y el Grace Hopper Celebration
+QUIZ_ANITA_BORG_ALT_4,A ACM e o Centro de Informações de Rede (NIC),The ACM and the Network Information Center (NIC),La ACM y el Centro de Información de Red (NIC)
+QUIZ_JOY_BUOLAMWINI_PERGUNTA,Qual organização foi fundada por Joy Buolamwini para combater vieses em sistemas de reconhecimento facial?,Which organization was founded by Joy Buolamwini to combat bias in facial recognition systems?,¿Qué organización fue fundada por Joy Buolamwini para combatir los sesgos en sistemas de reconocimiento facial?
+QUIZ_JOY_BUOLAMWINI_ALT_1,Systers,Systers,Systers
+QUIZ_JOY_BUOLAMWINI_ALT_2,Stanford HAI,Stanford HAI,Stanford HAI
+QUIZ_JOY_BUOLAMWINI_ALT_3,DAIR,DAIR,DAIR
+QUIZ_JOY_BUOLAMWINI_ALT_4,Algorithmic Justice League,Algorithmic Justice League,Algorithmic Justice League
+QUIZ_ELIZABETH_FEINLER_PERGUNTA,"Sob a direção de Elizabeth 'Jake' Feinler na ARPANET, qual sistema fundamental da internet foi criado e administrado por sua equipe?","Under Elizabeth 'Jake' Feinler's direction at ARPANET, which fundamental internet system was created and managed by her team?","Bajo la dirección de Elizabeth 'Jake' Feinler en ARPANET, ¿qué sistema fundamental de internet fue creado y administrado por su equipo?"
+QUIZ_ELIZABETH_FEINLER_ALT_1,"Os primeiros registros de domínios, o serviço Whois e os TLDs (.com, .org, .gov)","The first domain registries, the Whois service, and TLDs (.com, .org, .gov)","Los primeros registros de dominios, el servicio Whois y los TLD (.com, .org, .gov)"
+QUIZ_ELIZABETH_FEINLER_ALT_2,O protocolo Spanning Tree (STP) para redes locais,The Spanning Tree Protocol (STP) for local networks,El protocolo Spanning Tree (STP) para redes locales
+QUIZ_ELIZABETH_FEINLER_ALT_3,O primeiro navegador web com interface gráfica,The first web browser with a graphical interface,El primer navegador web con interfaz gráfica
+QUIZ_ELIZABETH_FEINLER_ALT_4,O algoritmo de busca baseado em IDF,The IDF-based search algorithm,El algoritmo de búsqueda basado en IDF
+QUIZ_MARCELA_ALVES_PEREIRA_PERGUNTA,"Em qual instituição Marcela Alves Pereira atua como professora ensinando disciplinas como POO, Redes e Arquitetura de Computadores?","At which institution does Marcela Alves Pereira teach courses such as OOP, Networks, and Computer Architecture?","¿En qué institución trabaja Marcela Alves Pereira como profesora enseñando asignaturas como POO, Redes y Arquitectura de Computadores?"
+QUIZ_MARCELA_ALVES_PEREIRA_ALT_1,USP,USP,USP
+QUIZ_MARCELA_ALVES_PEREIRA_ALT_2,IFBA,IFBA,IFBA
+QUIZ_MARCELA_ALVES_PEREIRA_ALT_3,MIT,MIT,MIT
+QUIZ_MARCELA_ALVES_PEREIRA_ALT_4,PUC-SP,PUC-SP,PUC-SP

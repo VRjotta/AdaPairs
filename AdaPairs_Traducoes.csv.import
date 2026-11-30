@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://71ha2xrhcd1y"
+
+[deps]
+
+files=["res://AdaPairs_Traducoes.pt_BR.translation", "res://AdaPairs_Traducoes.en.translation", "res://AdaPairs_Traducoes.es.translation"]
+
+source_file="res://AdaPairs_Traducoes.csv"
+dest_files=["res://AdaPairs_Traducoes.pt_BR.translation", "res://AdaPairs_Traducoes.en.translation", "res://AdaPairs_Traducoes.es.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

@@ -1,0 +1,30 @@
+keys,pt_BR
+TEXTO_NOME_JOGADOR,Jogador %d
+TEXTO_PLACAR,"%s
+Fase 1: %d  |  Fase 2: %d"
+TEXTO_VEZ,Vez de: %s
+TEXTO_PAGINA,Página %d de %d
+BOTAO_PAGINA_ANTERIOR,Anterior
+BOTAO_PROXIMA_PAGINA,Próxima
+MSG_ESCOLHA_CARTA,Escolha uma carta.
+MSG_PROXIMO_JOGADOR,Próximo jogador: %s
+TITULO_FIM_DE_JOGO,Fim de jogo!
+MSG_VITORIA_SOLO,"Vencedor: %s
+Fase 1: %d pontos  |  Fase 2: %d pontos"
+MSG_VITORIA_GERAL,Vencedor: %s
+MSG_EMPATE_GERAL,Empate entre: %s
+MSG_VENCEDOR_FASE1,Vencedor da Fase 1: %s (%d pontos)
+MSG_EMPATE_FASE1,Empate na Fase 1: %s (%d pontos)
+MSG_VENCEDOR_FASE2,Vencedor da Fase 2: %s (%d pontos)
+MSG_EMPATE_FASE2,Empate na Fase 2: %s (%d pontos)
+BOTAO_VOLTAR_MENU,Voltar ao menu
+QUIZ_MULHER_01_PERGUNTA,Escreva aqui a pergunta da mulher 1
+QUIZ_MULHER_01_ALT_1,Alternativa 1 (correta)
+QUIZ_MULHER_01_ALT_2,Alternativa 2
+QUIZ_MULHER_01_ALT_3,Alternativa 3
+QUIZ_MULHER_01_ALT_4,Alternativa 4
+QUIZ_MULHER_02_PERGUNTA,Escreva aqui a pergunta da mulher 2
+QUIZ_MULHER_02_ALT_1,Alternativa 1
+QUIZ_MULHER_02_ALT_2,Alternativa 2 (correta)
+QUIZ_MULHER_02_ALT_3,Alternativa 3
+QUIZ_MULHER_02_ALT_4,Alternativa 4
