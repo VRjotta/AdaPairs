@@ -295,14 +295,20 @@ func _abrir_fase() -> void:
 	_estado = Estado.ABERTURA
 	_atualizar_botoes_pagina()
 	await _tocar_animacao(anim_abertura)
+	if not is_inside_tree():
+		return
 	if _paginas.is_empty():
 		push_error("Fase2: nenhuma carta recebida. Registre na fase 1 ou preencha 'teste_texturas'.")
 		_mostrar_resultado()
 		return
 	livro.show()
 	await get_tree().process_frame  # garante o tamanho correto de AreaCartas
+	if not is_inside_tree():
+		return
 	_mostrar_pagina()
 	await _mostrar_mensagem("MSG_ESCOLHA_CARTA")
+	if not is_inside_tree():
+		return
 	_liberar_escolha()
 
 
@@ -357,18 +363,24 @@ func _ao_responder(indice_botao: int) -> void:
 		_pontuacoes[jogador] = maxi(0, _pontuacoes[jogador] - pontos_perdidos_por_erro)
 	_atualizar_textos()
 	await _esperar(tempo_mostrar_resposta)
+	if not is_inside_tree():
+		return
 
 	painel_quiz.hide()
 	_remover_carta(_carta_escolhida)  # some acertando OU errando
 
 	_tocar_som(som_acerto if acertou else som_erro)
 	await _tocar_animacao(anim_acerto if acertou else anim_erro)
+	if not is_inside_tree():
+		return
 
 	var acabou := _total_cartas() == 0
 	if not acertou and not acabou and _ordem.size() > 1:
 		_posicao_vez = (_posicao_vez + 1) % _ordem.size()
 		_atualizar_textos()
 		await _mostrar_mensagem("MSG_PROXIMO_JOGADOR", _jogador_atual())
+		if not is_inside_tree():
+			return
 
 	if acabou:
 		_mostrar_resultado()
@@ -379,12 +391,18 @@ func _ao_responder(indice_botao: int) -> void:
 		if destino == -1:
 			destino = _buscar_pagina(-1)
 		await _virar_para(destino)
+		if not is_inside_tree():
+			return
 
 	await _mostrar_mensagem("MSG_ESCOLHA_CARTA")
+	if not is_inside_tree():
+		return
 	_liberar_escolha()
 
 
 func _remover_carta(botao: TextureButton) -> void:
+	if botao == null:
+		return
 	for pagina in _paginas:
 		var i: int = pagina.find(botao)
 		if i != -1:
@@ -427,6 +445,8 @@ func _ao_mudar_pagina(direcao: int) -> void:
 		return
 	_tocar_som(som_clique_pagina)
 	await _virar_para(destino)
+	if not is_inside_tree():
+		return
 	_liberar_escolha()
 
 
@@ -440,6 +460,8 @@ func _virar_para(destino: int) -> void:
 		livro.hide()
 	# Para voltar, a mesma animação toca de trás para frente.
 	await _tocar_animacao(anim_virar_pagina, voltando)
+	if not is_inside_tree():
+		return
 	_pagina_atual = destino
 	livro.show()
 	area_cartas.show()
@@ -485,7 +507,7 @@ func _atualizar_resultado() -> void:
 	label_vencedor_2.hide()
 
 	if _pontuacoes.size() == 1:
-		label_vencedor_1.text = tr("MSG_VITORIA") % _pontuacoes[0]
+		label_vencedor_1.text = "%s\n%s" % [tr("MSG_VITORIA"), tr("TEXTO_PONTOS") % _pontuacoes[0]]
 		return
 
 	var vencedores := _vencedores(_pontuacoes)
@@ -494,10 +516,10 @@ func _atualizar_resultado() -> void:
 	else:
 		label_vencedor_1.text = tr("MSG_EMPATE_GERAL") % _nomes(vencedores)
 
-	var linhas := PackedStringArray()
+	var linhas_placar := PackedStringArray()
 	for i in _pontuacoes.size():
-		linhas.append(tr("VITORIA_LINHA_PONTOS") % [i + 1, _pontuacoes[i]])
-	label_vencedor_2.text = "\n".join(linhas)
+		linhas_placar.append(tr("VITORIA_LINHA_PONTOS") % [i + 1, _pontuacoes[i]])
+	label_vencedor_2.text = "\n".join(linhas_placar)
 	label_vencedor_2.show()
 
 
@@ -510,6 +532,8 @@ func _ao_voltar_menu() -> void:
 	if som_clique_menu:
 		# Pequena espera para o clique ser ouvido antes de trocar de cena.
 		await _esperar(minf(som_clique_menu.get_length(), 0.4))
+	if not is_inside_tree():
+		return
 	DadosJogo.limpar()
 	get_tree().change_scene_to_file(cena_menu)
 
@@ -585,11 +609,15 @@ func _mostrar_mensagem(chave: String, jogador: int = -1) -> void:
 	_atualizar_textos()
 	label_mensagem.show()
 	await _esperar(tempo_mensagem)
+	if not is_inside_tree():
+		return
 	label_mensagem.hide()
 	_chave_mensagem = ""
 
 
 func _esperar(segundos: float) -> void:
+	if not is_inside_tree():
+		return
 	await get_tree().create_timer(segundos).timeout
 
 
@@ -614,6 +642,8 @@ func _tocar_video(video: VideoStreamPlayer) -> void:
 	else:
 		push_warning("Fase2: o vídeo de '%s' não tocou." % video.name)
 		await _esperar(tempo_sem_animacao)
+	if not is_inside_tree():
+		return
 	video.stop()
 	video.hide()
 
@@ -637,11 +667,13 @@ func _tocar_sprite(anim: AnimatedSprite2D, ao_contrario: bool) -> void:
 	else:
 		anim.play(anim.animation)
 	await anim.animation_finished
+	if not is_inside_tree():
+		return
 	anim.hide()
 
 
 func _tocar_som(som: AudioStream) -> void:
-	if som == null:
+	if som == null or not is_inside_tree():
 		return
 	var player := AudioStreamPlayer.new()
 	player.stream = som

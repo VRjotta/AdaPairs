@@ -59,6 +59,7 @@ label_titulo_final = NodePath("TelaFinal/Centro/Caixa/Titulo")
 label_vencedor_1 = NodePath("TelaFinal/Centro/Caixa/Vencedor1")
 label_vencedor_2 = NodePath("TelaFinal/Centro/Caixa/Vencedor2")
 botao_menu = NodePath("TelaFinal/Centro/Caixa/BotaoMenu")
+cena_menu = "uid://bj7hsv74cfuy"
 anim_abertura = NodePath("VideoStreamPlayer")
 anim_virar_pagina = NodePath("")
 anim_acerto = NodePath("CamadaEfeitos/VideoStreamPlayer")

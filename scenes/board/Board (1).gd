@@ -508,7 +508,7 @@ func _animar_destaque(indice: int) -> void:
 # Monta o texto final da fase 1: parcial do placar antes de seguir para a fase 2
 func _texto_resultado() -> String:
 	if num_jogadores == 1:
-		return tr("MSG_VITORIA") % pontuacoes[0]
+		return "%s\n%s" % [tr("MSG_VITORIA"), tr("TEXTO_PONTOS") % pontuacoes[0]]
 
 	var maior: int = pontuacoes.max()
 	var vencedores: Array = []
