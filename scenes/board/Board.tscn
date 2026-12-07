@@ -34,6 +34,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6puts")
+pares_2_jogadores = 2
 colunas_3_jogadores = 10
 colunas_4_jogadores = 10
 tempo_memorizacao_fase1 = 5.0

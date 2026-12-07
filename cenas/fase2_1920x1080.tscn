@@ -6,7 +6,6 @@
 [ext_resource type="VideoStream" uid="uid://dkbca1kclnxga" path="res://assets/images/fase 2/Livro-fase-2.ogv" id="3_fyyam"]
 [ext_resource type="AudioStream" uid="uid://bmx86mx8mce3m" path="res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato.mp3" id="3_v0kjh"]
 [ext_resource type="Texture2D" uid="uid://cyw7t02qu8wym" path="res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png" id="4_qudgf"]
-[ext_resource type="VideoStream" uid="uid://bc7nsplj7py3d" path="res://assets/images/fase 2/Passando-a-pagina.ogv" id="5_ynnnk"]
 [ext_resource type="FontFile" uid="uid://c1ec4mbshhfgn" path="res://assets/fontes/Poppins-Medium.ttf" id="7_v0kjh"]
 [ext_resource type="Script" uid="uid://cwl83t7xwrsga" path="res://cenas/botao_menu.gd" id="8_7mgfi"]
 
@@ -61,7 +60,7 @@ label_vencedor_1 = NodePath("TelaFinal/Centro/Caixa/Vencedor1")
 label_vencedor_2 = NodePath("TelaFinal/Centro/Caixa/Vencedor2")
 botao_menu = NodePath("TelaFinal/Centro/Caixa/BotaoMenu")
 anim_abertura = NodePath("VideoStreamPlayer")
-anim_virar_pagina = NodePath("VideoStreamPlayer2")
+anim_virar_pagina = NodePath("")
 anim_acerto = NodePath("CamadaEfeitos/VideoStreamPlayer")
 anim_erro = NodePath("CamadaEfeitos/VideoStreamPlayer2")
 som_clique_carta = ExtResource("2_7mgfi")
@@ -212,19 +211,11 @@ theme_override_font_sizes/font_size = 24
 theme_override_styles/normal = SubResource("StyleBoxFlat_wjfn2")
 autowrap_mode = 3
 
-[node name="VideoStreamPlayer2" type="VideoStreamPlayer" parent="." unique_id=1305313141]
-layout_mode = 0
-offset_left = 960.0
-offset_top = 600.0
-offset_right = 1000.0
-offset_bottom = 640.0
-stream = ExtResource("5_ynnnk")
-
 [node name="Placar" type="VBoxContainer" parent="." unique_id=288989304]
 layout_mode = 0
 anchor_right = 1.0
-offset_top = 7.0
-offset_bottom = 130.0
+offset_top = 19.4
+offset_bottom = 142.40007
 
 [node name="LinhaPlacar" type="HBoxContainer" parent="Placar" unique_id=180057994]
 layout_mode = 2

@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796678395
+::res://::1796679143
 AdaPairs_Traducoes2.csv::Translation::4900717621212077010::1796678392::1796678398::1::::<><><>0<>0<>d4619a251dbfc8bc12f6d09b71a1d0dd<>res://AdaPairs_Traducoes2.pt_BR.translation<*>res://AdaPairs_Traducoes2.en.translation<*>res://AdaPairs_Traducoes2.es.translation::
 AdaPairs_Traducoes2.en.translation::OptimizedTranslation::1874086788781776581::1796678398::0::1::::<><><>0<>0<><>::
 AdaPairs_Traducoes2.es.translation::OptimizedTranslation::5685515763888212770::1796678398::0::1::::<><><>0<>0<><>::
@@ -15,6 +15,7 @@ Cópia de AdaPairs - Página1 2.pt_BR.translation::OptimizedTranslation::4212125
 Cópia de AdaPairs - Página1.en.translation::OptimizedTranslation::7683968277513929247::1795924082::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1.es.translation::OptimizedTranslation::317258486347676940::1795924082::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1.pt_BR.translation::OptimizedTranslation::3854733591358337135::1795924082::0::1::::<><><>0<>0<><>::
+export_presets.cfg::TextFile::-1::1796679143::0::1::::<><><>0<>0<><>::
 teste_card.gd::GDScript::4004472465205778134::1791828082::0::1::::<>Node<><>0<>0<><>::
 traducoes.en.translation::OptimizedTranslation::59435253892062308::1795896248::0::1::::<><><>0<>0<><>::
 traducoes.es.translation::OptimizedTranslation::6989209751469027525::1795896248::0::1::::<><><>0<>0<><>::
@@ -137,7 +138,7 @@ ResumeCard.gd::GDScript::7003495652001133405::1791828082::0::1::::<>TextureButto
 ResumeCard.tscn::PackedScene::8007422609974726989::1791990212::0::1::::<><><>0<>0<><>::uid://d4gwwfqnruu2f::::res://assets/images/CartaVerso.png<>uid://c61ssx8xhifld::::res://scenes/card/ResumeCard.gd
 ::res://scenes/main/::1790726215
 Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
-::res://scenes/menu/::1796678222
+::res://scenes/menu/::1796678451
 arco.gd::GDScript::3485394088694495323::1795923592::0::1::::<>Label<><>0<>1<><>::
 BotaoJogar.gdshader::Shader::7235917126749068950::1793708963::0::1::::<><><>0<>0<><>::
 Button2.gd::GDScript::6129139339230010884::1791941345::0::1::::Button2<>TextureButton<><>0<>0<><>::
@@ -158,7 +159,7 @@ radius.gd::GDScript::9159821051234996697::1793710331::0::1::::<>Control<><>0<>0<
 Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
 slider_volume.gd::GDScript::1061284391600337263::1796002399::0::1::::<>HSlider<><>0<>0<><>::
 TelaCreditos.tscn::PackedScene::8565553167150351702::1791832501::0::1::::<><><>0<>0<><>::
-TelaDeTitulo.tscn::PackedScene::90724667104399220::1796678222::0::1::::<><><>0<>0<><>::uid://bflr35bscl1on::::res://scenes/menu/tela_de_titulo2.gd<>uid://blodw2lhw0ijm::::res://assets/images/CenarioLuzApagada.png<>uid://c3cu705ano1lv::::res://assets/videos/videoconfig2.ogv<>uid://yratk1b6ef7c::::res://assets/images/cenarioLuzLigada.png<>uid://duwfcqtv1110h::::res://scenes/menu/cliqueIrregular.gd<>uid://d1t6inqis8wxc::::res://assets/videos/Animacao1Player.ogv<>uid://ctlababb6ysue::::res://scenes/menu/Button2.gd<>uid://dythpcuse6eth::::res://assets/videos/Animacao2Player.ogv<>uid://famth2u5g2ts::::res://assets/images/Mulheres/TituloAdaPairs.png<>uid://do1isdjs1lf7q::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3<>uid://cdmk4qpsngtha::::res://scenes/menu/button_3.gd<>uid://dxoxp4o1mefrd::::res://assets/images/CadeiraIluminada.png<>uid://g0hipkk15788::::res://scenes/menu/label_1p.gd<>uid://cee2gmyfdb3f3::::res://assets/images/CadeiraIluminada2.png<>uid://bpwl6wyp4u1e2::::res://scenes/menu/arco.gd<>uid://bwcbunr4ypddf::::res://assets/images/Botões/botaoescuro.png<>uid://b8e2f1oh27lgf::::res://scenes/menu/label_2p.gd<>uid://uv5vk6xojuta::::res://assets/images/Botões/botaoEscuroHightLight.png<>uid://dc5p01htoqg1o::::res://assets/images/pergaminho.png<>uid://pedg05stttxn::::res://scenes/menu/slider_volume.gd<>uid://16yyxn7tpwln::::res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3
+TelaDeTitulo.tscn::PackedScene::90724667104399220::1796678451::0::1::::<><><>0<>0<><>::uid://bflr35bscl1on::::res://scenes/menu/tela_de_titulo2.gd<>uid://blodw2lhw0ijm::::res://assets/images/CenarioLuzApagada.png<>uid://c3cu705ano1lv::::res://assets/videos/videoconfig2.ogv<>uid://yratk1b6ef7c::::res://assets/images/cenarioLuzLigada.png<>uid://duwfcqtv1110h::::res://scenes/menu/cliqueIrregular.gd<>uid://d1t6inqis8wxc::::res://assets/videos/Animacao1Player.ogv<>uid://ctlababb6ysue::::res://scenes/menu/Button2.gd<>uid://dythpcuse6eth::::res://assets/videos/Animacao2Player.ogv<>uid://famth2u5g2ts::::res://assets/images/Mulheres/TituloAdaPairs.png<>uid://do1isdjs1lf7q::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3<>uid://cdmk4qpsngtha::::res://scenes/menu/button_3.gd<>uid://dxoxp4o1mefrd::::res://assets/images/CadeiraIluminada.png<>uid://g0hipkk15788::::res://scenes/menu/label_1p.gd<>uid://cee2gmyfdb3f3::::res://assets/images/CadeiraIluminada2.png<>uid://bpwl6wyp4u1e2::::res://scenes/menu/arco.gd<>uid://bwcbunr4ypddf::::res://assets/images/Botões/botaoescuro.png<>uid://b8e2f1oh27lgf::::res://scenes/menu/label_2p.gd<>uid://uv5vk6xojuta::::res://assets/images/Botões/botaoEscuroHightLight.png<>uid://dc5p01htoqg1o::::res://assets/images/pergaminho.png<>uid://pedg05stttxn::::res://scenes/menu/slider_volume.gd<>uid://16yyxn7tpwln::::res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3
 TelaOpcoes.tscn::PackedScene::6566137306307018472::1791832501::0::1::::<><><>0<>0<><>::res://assets/images/landscape.jpg
 tela_de_titulo2.gd::GDScript::2761156826350569417::1796678154::0::1::::<>Control<><>0<>0<><>::
 tela_de_titulo.gd::GDScript::7761841617826449917::1791941693::0::1::::<>RefCounted<><>0<>0<><>::
@@ -183,7 +184,8 @@ Light-Switch-Sound-Effect (mp3cut.net) (2).mp3::AudioStreamMP3::1890406941444257
 Light-Switch-Sound-Effect.mp3::AudioStreamMP3::3460464507569655617::1791986714::1791986714::1::::<><><>0<>0<>f312321d3c41450d9aa47fb7f1b7b7cd<>res://.godot/imported/Light-Switch-Sound-Effect.mp3-0cfd217bad9bb724f9a2132bf192d642.mp3str::
 Música Fast AdaPairs.mp3::AudioStreamMP3::719610376585365357::1791943036::1791990221::1::::<><><>0<>0<>0a92f6d318ae8fd91827a1ca8114127c<>res://.godot/imported/Música Fast AdaPairs.mp3-3a0705ff4e31811bbe64d981b4b08c65.mp3str::
 Música Slow AdaPairs.mp3::AudioStreamMP3::502221523874380840::1791943036::1791990221::1::::<><><>0<>0<>de4cf2ba01fd5c3ff0cf955da8c3971f<>res://.godot/imported/Música Slow AdaPairs.mp3-6bc0de116c34425fa64ff36b2944faf7.mp3str::
-::res://testes/::1791828088
+::res://testes/::1796679733
+CartaVerso.png::CompressedTexture2D::3340012658826039001::1796679733::1796679733::1::::<><><>0<>0<>88059a3452889098bcbb3cb0bc62abb9<>res://.godot/imported/CartaVerso.png-9fdf813cc21bd575d9acf69a5eba4940.ctex::
 icon.svg::CompressedTexture2D::7515949642527437628::1791828082::1791828088::1::::<><><>0<>0<>2b8ef016ac5abfaaae7a88d42e97542d<>res://.godot/imported/icon.svg-aaa7219656b2abbc0b202470095ff5c6.ctex::
 TesteTabuleiro.gd::GDScript::2556358155207266869::1791828082::0::1::::<>Control<><>0<>0<><>::
 teste_card.tscn::PackedScene::4788276201954531088::1791828082::0::1::::<><><>0<>0<><>::uid://bxb2cumpd4207::::res://teste_card.gd

@@ -13,7 +13,7 @@ config_version=5
 config/name="AdaPairs"
 run/main_scene="uid://bj7hsv74cfuy"
 config/features=PackedStringArray("4.7", "Mobile")
-config/icon="res://testes/icon.svg"
+config/icon="uid://bnt6rxyc17ekv"
 
 [autoload]
 
