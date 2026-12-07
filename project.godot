@@ -21,8 +21,7 @@ DadosJogo="*uid://b1k3icu8j8d02"
 
 [display]
 
-window/size/viewport_width=1920
-window/size/viewport_height=1080
+window/size/mode=3
 window/size/window_width_override=1280
 window/size/window_height_override=720
 window/stretch/mode="canvas_items"
@@ -37,7 +36,7 @@ theme/custom_font="uid://c6xmfhq81opx8"
 
 [internationalization]
 
-locale/translations=PackedStringArray("res://AdaPairs_Traducoes.en.translation", "res://AdaPairs_Traducoes.es.translation", "res://AdaPairs_Traducoes.pt_BR.translation")
+locale/translations=PackedStringArray("res://AdaPairs_Traducoes2.en.translation", "res://AdaPairs_Traducoes2.es.translation", "res://AdaPairs_Traducoes2.pt_BR.translation")
 
 [physics]
 

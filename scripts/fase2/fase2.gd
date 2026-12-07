@@ -22,6 +22,7 @@ enum Estado { ABERTURA, ESCOLHENDO, PERGUNTA, RESPONDENDO, VIRANDO, FIM }
 @export var linha_placar: HBoxContainer
 @export var label_vez: Label
 @export var label_mensagem: Label
+@export var tamanho_fonte_placar: int = 24
 
 @export_group("Tela final")
 @export var tela_final: Control
@@ -80,8 +81,7 @@ enum Estado { ABERTURA, ESCOLHENDO, PERGUNTA, RESPONDENDO, VIRANDO, FIM }
 var _estado: Estado = Estado.ABERTURA
 var _paginas: Array = []          # cada página é uma Array de TextureButton
 var _pagina_atual: int = 0
-var _pontos_fase1: Array[int] = []
-var _pontos_fase2: Array[int] = []
+var _pontuacoes: Array[int] = []  # pontuação unificada (começa com os pontos da fase 1)
 var _ordem: Array[int] = []       # índices dos jogadores na ordem de jogada
 var _posicao_vez: int = 0
 var _carta_escolhida: TextureButton
@@ -148,11 +148,56 @@ func _preparar_nos() -> void:
 	carta_destaque.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	carta_destaque.custom_minimum_size = tamanho_carta * escala_destaque
 
+	# Estilo dos botões de virar página (marrons com texto branco) e label da página (preto)
+	_estilizar_botao_marrom(botao_anterior)
+	_estilizar_botao_marrom(botao_proxima)
+	label_pagina.add_theme_color_override("font_color", Color.BLACK)
+
 	botao_anterior.pressed.connect(_ao_mudar_pagina.bind(-1))
 	botao_proxima.pressed.connect(_ao_mudar_pagina.bind(1))
 	botao_menu.pressed.connect(_ao_voltar_menu)
 	for i in botoes_alternativas.size():
 		botoes_alternativas[i].pressed.connect(_ao_responder.bind(i))
+
+
+func _estilizar_botao_marrom(botao: BaseButton) -> void:
+	if not (botao is Button):
+		push_warning("Fase2: '%s' não é um nó Button comum (é TextureButton), por isso não tem texto." % botao.name)
+		return
+	var btn := botao as Button
+
+	# Força a cor do texto para BRANCO em todos os estados
+	btn.add_theme_color_override("font_color", Color.WHITE)
+	btn.add_theme_color_override("font_hover_color", Color.WHITE)
+	btn.add_theme_color_override("font_pressed_color", Color.WHITE)
+	btn.add_theme_color_override("font_focus_color", Color.WHITE)
+	btn.add_theme_color_override("font_hover_pressed_color", Color.WHITE)
+	btn.add_theme_color_override("font_disabled_color", Color(1.0, 1.0, 1.0, 0.6))
+
+	# Cria a caixa marrom
+	var estilo_normal := StyleBoxFlat.new()
+	estilo_normal.bg_color = Color("#5C3A21") # Marrom
+	estilo_normal.set_corner_radius_all(8)
+	estilo_normal.content_margin_left = 16
+	estilo_normal.content_margin_right = 16
+	estilo_normal.content_margin_top = 8
+	estilo_normal.content_margin_bottom = 8
+
+	var estilo_hover := estilo_normal.duplicate()
+	estilo_hover.bg_color = Color("#7A4E2D") # Marrom mais claro ao passar o mouse
+
+	var estilo_pressed := estilo_normal.duplicate()
+	estilo_pressed.bg_color = Color("#3D2514") # Marrom mais escuro ao clicar
+
+	var estilo_disabled := estilo_normal.duplicate()
+	estilo_disabled.bg_color = Color("#5C3A21", 0.45) # Marrom apagado quando não há mais páginas
+
+	# Aplica o fundo marrom em todos os estados (inclusive focus)
+	btn.add_theme_stylebox_override("normal", estilo_normal)
+	btn.add_theme_stylebox_override("hover", estilo_hover)
+	btn.add_theme_stylebox_override("pressed", estilo_pressed)
+	btn.add_theme_stylebox_override("focus", estilo_normal)
+	btn.add_theme_stylebox_override("disabled", estilo_disabled)
 
 
 func _carregar_dados() -> void:
@@ -163,15 +208,13 @@ func _carregar_dados() -> void:
 			if textura:
 				cartas.append({"id": textura.resource_path.get_file().get_basename(), "textura": textura})
 
+	# Inicia o placar da fase 2 com os pontos já conquistados na fase 1
 	if DadosJogo.pontos_fase1.is_empty():
-		_pontos_fase1 = teste_pontos_fase1.duplicate()
+		_pontuacoes = teste_pontos_fase1.duplicate()
 	else:
-		_pontos_fase1 = DadosJogo.pontos_fase1.duplicate()
-	if _pontos_fase1.is_empty():
-		_pontos_fase1 = [0]
-
-	_pontos_fase2.resize(_pontos_fase1.size())
-	_pontos_fase2.fill(0)
+		_pontuacoes = DadosJogo.pontos_fase1.duplicate()
+	if _pontuacoes.is_empty():
+		_pontuacoes = [0]
 
 	cartas.shuffle()
 	_criar_cartas(cartas)
@@ -233,12 +276,12 @@ func _mostrar_pagina() -> void:
 
 
 func _definir_ordem() -> void:
-	_ordem.assign(range(_pontos_fase1.size()))
-	# Menor pontuação primeiro. Em empate, vem o jogador de menor número.
+	_ordem.assign(range(_pontuacoes.size()))
+	# Menor pontuação na fase 1 joga primeiro. Em empate, vem o jogador de menor número.
 	_ordem.sort_custom(func(a: int, b: int) -> bool:
-		if _pontos_fase1[a] == _pontos_fase1[b]:
+		if _pontuacoes[a] == _pontuacoes[b]:
 			return a < b
-		return _pontos_fase1[a] < _pontos_fase1[b])
+		return _pontuacoes[a] < _pontuacoes[b])
 	_posicao_vez = 0
 
 
@@ -309,9 +352,9 @@ func _ao_responder(indice_botao: int) -> void:
 
 	var jogador := _jogador_atual()
 	if acertou:
-		_pontos_fase2[jogador] += pontos_por_acerto
+		_pontuacoes[jogador] += pontos_por_acerto
 	else:
-		_pontos_fase2[jogador] -= pontos_perdidos_por_erro
+		_pontuacoes[jogador] = maxi(0, _pontuacoes[jogador] - pontos_perdidos_por_erro)
 	_atualizar_textos()
 	await _esperar(tempo_mostrar_resposta)
 
@@ -437,28 +480,25 @@ func _nomes(jogadores: Array[int]) -> String:
 	return ", ".join(nomes)
 
 
-func _texto_vencedor(jogadores: Array[int], pontos: Array[int], chave_um: String, chave_empate: String) -> String:
-	var chave := chave_um if jogadores.size() == 1 else chave_empate
-	return tr(chave) % [_nomes(jogadores), pontos[jogadores[0]]]
-
-
 func _atualizar_resultado() -> void:
 	label_titulo_final.text = tr("TITULO_FIM_DE_JOGO")
 	label_vencedor_2.hide()
 
-	if _pontos_fase1.size() == 1:
-		label_vencedor_1.text = tr("MSG_VITORIA_SOLO") % [_nome_jogador(0), _pontos_fase1[0], _pontos_fase2[0]]
+	if _pontuacoes.size() == 1:
+		label_vencedor_1.text = tr("MSG_VITORIA") % _pontuacoes[0]
 		return
 
-	var v1 := _vencedores(_pontos_fase1)
-	var v2 := _vencedores(_pontos_fase2)
-	if v1 == v2:
-		var chave := "MSG_VITORIA_GERAL" if v1.size() == 1 else "MSG_EMPATE_GERAL"
-		label_vencedor_1.text = tr(chave) % _nomes(v1)
+	var vencedores := _vencedores(_pontuacoes)
+	if vencedores.size() == 1:
+		label_vencedor_1.text = tr("MSG_VITORIA_GERAL") % _nomes(vencedores)
 	else:
-		label_vencedor_1.text = _texto_vencedor(v1, _pontos_fase1, "MSG_VENCEDOR_FASE1", "MSG_EMPATE_FASE1")
-		label_vencedor_2.text = _texto_vencedor(v2, _pontos_fase2, "MSG_VENCEDOR_FASE2", "MSG_EMPATE_FASE2")
-		label_vencedor_2.show()
+		label_vencedor_1.text = tr("MSG_EMPATE_GERAL") % _nomes(vencedores)
+
+	var linhas := PackedStringArray()
+	for i in _pontuacoes.size():
+		linhas.append(tr("VITORIA_LINHA_PONTOS") % [i + 1, _pontuacoes[i]])
+	label_vencedor_2.text = "\n".join(linhas)
+	label_vencedor_2.show()
 
 
 func _ao_voltar_menu() -> void:
@@ -519,14 +559,18 @@ func _atualizar_botoes_texto() -> void:
 func _atualizar_placar() -> void:
 	if _ordem.is_empty():
 		return
-	while linha_placar.get_child_count() < _pontos_fase1.size():
+	while linha_placar.get_child_count() < _pontuacoes.size():
 		var novo := Label.new()
 		novo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		novo.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		linha_placar.add_child(novo)
-	for i in _pontos_fase1.size():
+	for i in _pontuacoes.size():
 		var label: Label = linha_placar.get_child(i)
-		label.text = tr("TEXTO_PLACAR") % [_nome_jogador(i), _pontos_fase1[i], _pontos_fase2[i]]
+		label.add_theme_font_size_override("font_size", tamanho_fonte_placar)
+		if _pontuacoes.size() == 1:
+			label.text = tr("TEXTO_PONTOS") % _pontuacoes[0]
+		else:
+			label.text = tr("PLACAR_JOGADOR") % [i + 1, _pontuacoes[i]]
 		var da_vez := i == _jogador_atual() and _estado != Estado.FIM
 		label.modulate = Color(1.0, 0.85, 0.2) if da_vez else Color.WHITE
 	label_vez.text = tr("TEXTO_VEZ") % _nome_jogador(_jogador_atual())

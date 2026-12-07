@@ -1,12 +1,14 @@
 [gd_scene format=3 uid="uid://cvjju3dserc2f"]
 
 [ext_resource type="Script" uid="uid://cp27nxmdc156d" path="res://scripts/fase2/fase2.gd" id="1_vi2ri"]
+[ext_resource type="AudioStream" uid="uid://do1isdjs1lf7q" path="res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3" id="2_7mgfi"]
 [ext_resource type="Texture2D" uid="uid://bpeifmth8hw6f" path="res://scenes/board/Fundo_Tabuleiro.png" id="2_7uqhr"]
 [ext_resource type="VideoStream" uid="uid://dkbca1kclnxga" path="res://assets/images/fase 2/Livro-fase-2.ogv" id="3_fyyam"]
+[ext_resource type="AudioStream" uid="uid://bmx86mx8mce3m" path="res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato.mp3" id="3_v0kjh"]
 [ext_resource type="Texture2D" uid="uid://cyw7t02qu8wym" path="res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png" id="4_qudgf"]
 [ext_resource type="VideoStream" uid="uid://bc7nsplj7py3d" path="res://assets/images/fase 2/Passando-a-pagina.ogv" id="5_ynnnk"]
-[ext_resource type="VideoStream" uid="uid://crs53u0q84q80" path="res://assets/images/fase 2/Acerto.ogv" id="6_7mgfi"]
-[ext_resource type="VideoStream" uid="uid://cawojftww4s7c" path="res://assets/images/fase 2/Erro.ogv" id="7_v0kjh"]
+[ext_resource type="FontFile" uid="uid://c1ec4mbshhfgn" path="res://assets/fontes/Poppins-Medium.ttf" id="7_v0kjh"]
+[ext_resource type="Script" uid="uid://cwl83t7xwrsga" path="res://cenas/botao_menu.gd" id="8_7mgfi"]
 
 [sub_resource type="Theme" id="Theme_k2w4o"]
 default_font_size = 27
@@ -18,13 +20,25 @@ atlas = ExtResource("2_7uqhr")
 atlas = ExtResource("4_qudgf")
 region = Rect2(284.5855, 29.066132, 1429.803, 1026.8657)
 
+[sub_resource type="Theme" id="Theme_7mgfi"]
+default_font = ExtResource("7_v0kjh")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kmmm1"]
+bg_color = Color(0.428218, 0.23201683, 0.044100314, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wjfn2"]
+bg_color = Color(0.428218, 0.23201683, 0.044100314, 1)
+
 [node name="Fase2" type="Control" unique_id=2112230471 node_paths=PackedStringArray("livro", "area_cartas", "botao_anterior", "botao_proxima", "label_pagina", "painel_quiz", "carta_destaque", "label_nome_mulher", "label_pergunta", "botoes_alternativas", "linha_placar", "label_vez", "label_mensagem", "tela_final", "label_titulo_final", "label_vencedor_1", "label_vencedor_2", "botao_menu", "anim_abertura", "anim_virar_pagina", "anim_acerto", "anim_erro")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_right = 768.0
+offset_bottom = 432.0
 grow_horizontal = 2
 grow_vertical = 2
+scale = Vector2(0.6, 0.6)
 theme = SubResource("Theme_k2w4o")
 script = ExtResource("1_vi2ri")
 livro = NodePath("Livro")
@@ -40,6 +54,7 @@ botoes_alternativas = [NodePath("Livro/PaginaDireita/PainelQuiz/AlternativaA"), 
 linha_placar = NodePath("Placar/LinhaPlacar")
 label_vez = NodePath("Placar/LabelVez")
 label_mensagem = NodePath("CamadaEfeitos/Mensagem")
+tamanho_fonte_placar = 45
 tela_final = NodePath("TelaFinal")
 label_titulo_final = NodePath("TelaFinal/Centro/Caixa/Titulo")
 label_vencedor_1 = NodePath("TelaFinal/Centro/Caixa/Vencedor1")
@@ -49,8 +64,14 @@ anim_abertura = NodePath("VideoStreamPlayer")
 anim_virar_pagina = NodePath("VideoStreamPlayer2")
 anim_acerto = NodePath("CamadaEfeitos/VideoStreamPlayer")
 anim_erro = NodePath("CamadaEfeitos/VideoStreamPlayer2")
+som_clique_carta = ExtResource("2_7mgfi")
+som_clique_alternativa = ExtResource("3_v0kjh")
+som_clique_pagina = ExtResource("2_7mgfi")
+som_clique_menu = ExtResource("2_7mgfi")
 tamanho_carta = Vector2(250, 350)
 deslocamento_maximo = 23.0
+pontos_por_acerto = 100
+pontos_perdidos_por_erro = 10
 
 [node name="Fundo" type="TextureRect" parent="." unique_id=41263078]
 layout_mode = 0
@@ -105,6 +126,7 @@ offset_left = 233.0
 offset_top = 792.0
 offset_right = 500.0
 offset_bottom = 852.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -128,6 +150,7 @@ layout_mode = 0
 offset_left = 33.0
 offset_right = 700.0
 offset_bottom = 867.0
+theme = SubResource("Theme_7mgfi")
 
 [node name="CartaDestaque" type="TextureRect" parent="Livro/PaginaDireita/PainelQuiz" unique_id=2059548802]
 layout_mode = 2
@@ -138,6 +161,8 @@ stretch_mode = 5
 [node name="NomeMulher" type="Label" parent="Livro/PaginaDireita/PainelQuiz" unique_id=458736382]
 auto_translate_mode = 2
 layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -145,28 +170,46 @@ vertical_alignment = 1
 auto_translate_mode = 2
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="AlternativaA" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=338885194]
 auto_translate_mode = 2
+modulate = Color(0.428218, 0.23201683, 0.044100314, 1)
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_kmmm1")
 autowrap_mode = 3
 
 [node name="AlternativaB" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=855150852]
 auto_translate_mode = 2
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_wjfn2")
 autowrap_mode = 3
 
 [node name="AlternativaC" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=2060075703]
 auto_translate_mode = 2
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_wjfn2")
 autowrap_mode = 3
 
 [node name="AlternativaD" type="Button" parent="Livro/PaginaDireita/PainelQuiz" unique_id=956537994]
 auto_translate_mode = 2
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_wjfn2")
 autowrap_mode = 3
 
 [node name="VideoStreamPlayer2" type="VideoStreamPlayer" parent="." unique_id=1305313141]
@@ -205,13 +248,11 @@ mouse_filter = 2
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-stream = ExtResource("6_7mgfi")
 
 [node name="VideoStreamPlayer2" type="VideoStreamPlayer" parent="CamadaEfeitos" unique_id=186673798]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
-stream = ExtResource("7_v0kjh")
 
 [node name="Mensagem" type="Label" parent="CamadaEfeitos" unique_id=4554281]
 auto_translate_mode = 2
@@ -267,3 +308,6 @@ vertical_alignment = 1
 auto_translate_mode = 2
 layout_mode = 2
 size_flags_horizontal = 4
+script = ExtResource("8_7mgfi")
+
+[connection signal="pressed" from="TelaFinal/Centro/Caixa/BotaoMenu" to="TelaFinal/Centro/Caixa/BotaoMenu" method="_on_pressed"]

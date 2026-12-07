@@ -1,5 +1,5 @@
 class_name ConfigJogo
-extends RefCounted
+extends Node
 
-# Guarda a escolha do menu para o tabuleiro ler (requer Godot 4.1+)
 static var num_jogadores: int = 1
+static var libras_ativo: bool = false

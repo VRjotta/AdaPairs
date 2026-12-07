@@ -43,6 +43,7 @@ extends Control
 @export var botao_idioma_pt: BaseButton
 @export var botao_idioma_en: BaseButton
 @export var botao_idioma_es: BaseButton
+@export var botao_idioma_libras: BaseButton
 
 @export_group("Vídeos e Transições")
 @export var video_player: VideoStreamPlayer
@@ -54,6 +55,8 @@ extends Control
 
 # Tela "Quantos jogadores?" (criada por código)
 var _seletor_jogadores: Control
+var _label_quantos_jogadores: Label
+var _botao_voltar_seletor: Button
 
 
 # ==============================================================================
@@ -107,13 +110,16 @@ func _ready() -> void:
 		slider_volume.value = db_to_linear(AudioServer.get_bus_volume_db(bus_idx))
 		slider_volume.value_changed.connect(_ao_mudar_volume)
 
-	# Botões de idioma
+	# Botões de idioma e Libras
 	if botao_idioma_pt:
 		botao_idioma_pt.pressed.connect(func(): _trocar_idioma("pt_BR"))
 	if botao_idioma_en:
 		botao_idioma_en.pressed.connect(func(): _trocar_idioma("en"))
 	if botao_idioma_es:
 		botao_idioma_es.pressed.connect(func(): _trocar_idioma("es"))
+	if botao_idioma_libras:
+		botao_idioma_libras.pressed.connect(_alternar_libras)
+		_atualizar_visual_libras()
 
 	_voltar_ao_menu_inicial()
 	# Conecta os sons automaticamente
@@ -121,6 +127,11 @@ func _ready() -> void:
 
 	# Criado depois da varredura de sons: os botões do seletor têm som próprio
 	_criar_seletor_jogadores()
+
+
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_TRANSLATION_CHANGED and is_node_ready():
+		_atualizar_textos_seletor()
 
 
 # ==============================================================================
@@ -233,10 +244,9 @@ func _criar_seletor_jogadores() -> void:
 	caixa.add_theme_constant_override("separation", 24)
 	margem.add_child(caixa)
 
-	var titulo := Label.new()
-	titulo.text = "Quantos jogadores?"
-	titulo.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	caixa.add_child(titulo)
+	_label_quantos_jogadores = Label.new()
+	_label_quantos_jogadores.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	caixa.add_child(_label_quantos_jogadores)
 
 	# Um botão para cada quantidade possível (2, 3, 4...)
 	var linha := HBoxContainer.new()
@@ -252,11 +262,19 @@ func _criar_seletor_jogadores() -> void:
 		b.pressed.connect(_ao_escolher_quantidade.bind(n))
 		linha.add_child(b)
 
-	var voltar := Button.new()
-	voltar.text = "Voltar"
-	voltar.pressed.connect(_tocar_som_voltar)
-	voltar.pressed.connect(_fechar_seletor_jogadores)
-	caixa.add_child(voltar)
+	_botao_voltar_seletor = Button.new()
+	_botao_voltar_seletor.pressed.connect(_tocar_som_voltar)
+	_botao_voltar_seletor.pressed.connect(_fechar_seletor_jogadores)
+	caixa.add_child(_botao_voltar_seletor)
+
+	_atualizar_textos_seletor()
+
+
+func _atualizar_textos_seletor() -> void:
+	if _label_quantos_jogadores:
+		_label_quantos_jogadores.text = tr("SELETOR_QUANTOS_JOGADORES")
+	if _botao_voltar_seletor:
+		_botao_voltar_seletor.text = tr("CONFIG_VOLTAR")
 
 
 func _abrir_seletor_jogadores() -> void:
@@ -301,6 +319,7 @@ func _mostrar_aba_idioma() -> void:
 		aba_audio.visible = false
 	if aba_idioma:
 		aba_idioma.visible = true
+	_atualizar_visual_libras()
 
 
 func _ao_mudar_volume(valor: float) -> void:
@@ -312,6 +331,18 @@ func _ao_mudar_volume(valor: float) -> void:
 func _trocar_idioma(locale: String) -> void:
 	TranslationServer.set_locale(locale)
 
+
+func _alternar_libras() -> void:
+	ConfigJogo.libras_ativo = not ConfigJogo.libras_ativo
+	if ConfigJogo.libras_ativo:
+		TranslationServer.set_locale("pt_BR")
+	_atualizar_visual_libras()
+
+
+func _atualizar_visual_libras() -> void:
+	if not botao_idioma_libras:
+		return
+	botao_idioma_libras.modulate = Color(0.55, 1.0, 0.65) if ConfigJogo.libras_ativo else Color.WHITE
 
 # ==============================================================================
 # 6. TRANSIÇÃO PARA O TABULEIRO
@@ -351,6 +382,7 @@ func _executar_transicao_para_tabuleiro() -> void:
 
 	get_tree().change_scene_to_file("res://scenes/board/Board.tscn")
 
+
 # ==============================================================================
 # FUNÇÕES DE ÁUDIO DOS BOTÕES
 # ==============================================================================
@@ -370,14 +402,17 @@ func _conectar_sons_nos_botoes(no_atual: Node) -> void:
 		if filho.get_child_count() > 0:
 			_conectar_sons_nos_botoes(filho)
 
+
 func _tocar_som_clique() -> void:
 	if som_clique:
 		som_clique.play()
 
+
 func _tocar_som_voltar() -> void:
 	if som_voltar:
 		som_voltar.play()
-		
+
+
 func _input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed:
 		if event.keycode == KEY_F11:

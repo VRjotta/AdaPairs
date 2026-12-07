@@ -1,6 +1,13 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796009271
+::res://::1796678395
+AdaPairs_Traducoes2.csv::Translation::4900717621212077010::1796678392::1796678398::1::::<><><>0<>0<>d4619a251dbfc8bc12f6d09b71a1d0dd<>res://AdaPairs_Traducoes2.pt_BR.translation<*>res://AdaPairs_Traducoes2.en.translation<*>res://AdaPairs_Traducoes2.es.translation::
+AdaPairs_Traducoes2.en.translation::OptimizedTranslation::1874086788781776581::1796678398::0::1::::<><><>0<>0<><>::
+AdaPairs_Traducoes2.es.translation::OptimizedTranslation::5685515763888212770::1796678398::0::1::::<><><>0<>0<><>::
+AdaPairs_Traducoes2.pt_BR.translation::OptimizedTranslation::5719295475601941580::1796678398::0::1::::<><><>0<>0<><>::
 AdaPairs_Traducoes.csv::Translation::2300143291414750712::1796009271::1796009273::1::::<><><>0<>0<>0180fb0cfefc2175b45b4390e2ae4cad<>res://AdaPairs_Traducoes.pt_BR.translation<*>res://AdaPairs_Traducoes.en.translation<*>res://AdaPairs_Traducoes.es.translation::
+AdaPairs_Traducoes.en.translation::OptimizedTranslation::7278738315647785262::1796009272::0::1::::<><><>0<>0<><>::
+AdaPairs_Traducoes.es.translation::OptimizedTranslation::1177772308349105428::1796009931::0::1::::<><><>0<>0<><>::
+AdaPairs_Traducoes.pt_BR.translation::OptimizedTranslation::1968272780901596987::1796009272::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1 2.csv::Translation::8889112484544421764::1795983985::1795984153::1::::<><><>0<>0<>8e6feb0ca52756bdafa2d8529a769951<>res://Cópia de AdaPairs - Página1 2.pt_BR.translation<*>res://Cópia de AdaPairs - Página1 2.en.translation<*>res://Cópia de AdaPairs - Página1 2.es.translation::
 Cópia de AdaPairs - Página1 2.en.translation::OptimizedTranslation::3297810549301221123::1795984153::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1 2.es.translation::OptimizedTranslation::7340929836920289476::1795984153::0::1::::<><><>0<>0<><>::
@@ -8,14 +15,11 @@ Cópia de AdaPairs - Página1 2.pt_BR.translation::OptimizedTranslation::4212125
 Cópia de AdaPairs - Página1.en.translation::OptimizedTranslation::7683968277513929247::1795924082::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1.es.translation::OptimizedTranslation::317258486347676940::1795924082::0::1::::<><><>0<>0<><>::
 Cópia de AdaPairs - Página1.pt_BR.translation::OptimizedTranslation::3854733591358337135::1795924082::0::1::::<><><>0<>0<><>::
-AdaPairs_Traducoes.pt_BR.translation::OptimizedTranslation::1968272780901596987::1796009272::0::1::::<><><>0<>0<><>::
-AdaPairs_Traducoes.en.translation::OptimizedTranslation::7278738315647785262::1796009272::0::1::::<><><>0<>0<><>::
-AdaPairs_Traducoes.es.translation::OptimizedTranslation::6147226811179604081::1796009272::0::1::::<><><>0<>0<><>::
 teste_card.gd::GDScript::4004472465205778134::1791828082::0::1::::<>Node<><>0<>0<><>::
 traducoes.en.translation::OptimizedTranslation::59435253892062308::1795896248::0::1::::<><><>0<>0<><>::
 traducoes.es.translation::OptimizedTranslation::6989209751469027525::1795896248::0::1::::<><><>0<>0<><>::
 traducoes.pt_BR.translation::OptimizedTranslation::6314716417246270715::1795896248::0::1::::<><><>0<>0<><>::
-::res://assets/::1791923600
+::res://assets/::1796655774
 ::res://assets/fontes/::1793706190
 Always in the Star.ttf::FontFile::6996914135306306715::1791923472::1791923601::1::::<><><>0<>0<>7f9bafd79cc60c74aad210cc213c4c55<>res://.godot/imported/Always in the Star.ttf-38f4b27b9bb1bfcae6e6727f0e00c70b.fontdata::
 Fredoka-Bold.ttf::FontFile::6081653063313044539::1793706165::1793706190::1::::<><><>0<>0<>377faedcb4ff1c7024af890dae79c837<>res://.godot/imported/Fredoka-Bold.ttf-ea18cc56699d4aa0923417ec59e01a62.fontdata::
@@ -88,16 +92,40 @@ Animacao1Player.ogv::VideoStreamTheora::9025292384031563664::1791849042::0::1:::
 Animacao2Player.ogv::VideoStreamTheora::8883469418344350101::1791849056::0::1::::<><><>0<>0<><>::
 videoconfig2.ogv::VideoStreamTheora::6743530589465353523::1791984274::0::1::::<><><>0<>0<><>::
 VideoConfig.ogv::VideoStreamTheora::872881331345827801::1791946797::0::1::::<><><>0<>0<><>::
-::res://cenas/::1796008791
+::res://assets/vídeos libras.ogv/::1796669204
+Ada Lovelace(01).ogv::VideoStreamTheora::9107987167827419147::1796668103::0::1::::<><><>0<>0<><>::
+Adele Goldberg(11).ogv::VideoStreamTheora::2903197076501092662::1796668156::0::1::::<><><>0<>0<><>::
+Anita Borg(19).ogv::VideoStreamTheora::2132611541505192713::1796668189::0::1::::<><><>0<>0<><>::
+Barbara Liskov(10).ogv::VideoStreamTheora::6711538834301274320::1796668228::0::1::::<><><>0<>0<><>::
+Carol Shaw(07).ogv::VideoStreamTheora::2487334368347012757::1796668270::0::1::::<><><>0<>0<><>::
+Edith Ranzini(08).ogv::VideoStreamTheora::8880919301116190358::1796668311::0::1::::<><><>0<>0<><>::
+Elizabeth Feinler(21).ogv::VideoStreamTheora::8249793293055084235::1796668361::0::1::::<><><>0<>0<><>::
+Fei-Fei Li(15).ogv::VideoStreamTheora::7017154606977795064::1796668394::0::1::::<><><>0<>0<><>::
+Frances Allen(09).ogv::VideoStreamTheora::600988490734170979::1796668444::0::1::::<><><>0<>0<><>::
+Grace Hopper(02).ogv::VideoStreamTheora::7025685226968858107::1796668490::0::1::::<><><>0<>0<><>::
+Jean E. Sammet(13).ogv::VideoStreamTheora::5243574185859557576::1796668539::0::1::::<><><>0<>0<><>::
+Joy Buolamwini(20).ogv::VideoStreamTheora::9030395216589696849::1796668584::0::1::::<><><>0<>0<><>::
+Karen Spärck Jones(05).ogv::VideoStreamTheora::3972798309579645963::1796668627::0::1::::<><><>0<>0<><>::
+Lynn Conway(17).ogv::VideoStreamTheora::3225727851508767389::1796668667::0::1::::<><><>0<>0<><>::
+Marcela Alves Pereira(22).ogv::VideoStreamTheora::4202266848981237626::1796668730::0::1::::<><><>0<>0<><>::
+Margaret Hamilton(03).ogv::VideoStreamTheora::245917825296417092::1796668783::0::1::::<><><>0<>0<><>::
+Mary Kenneth Keller(12).ogv::VideoStreamTheora::8399823023370083079::1796668828::0::1::::<><><>0<>0<><>::
+Radia Perlman(04).ogv::VideoStreamTheora::2791393828450219355::1796668866::0::1::::<><><>0<>0<><>::
+Shafi Goldwasser(18).ogv::VideoStreamTheora::9114027585127003826::1796668898::0::1::::<><><>0<>0<><>::
+Sophie Wilson(14).ogv::VideoStreamTheora::7521240767435751790::1796668914::0::1::::<><><>0<>0<><>::
+Susan Kare(06).ogv::VideoStreamTheora::7818465505222465209::1796668938::0::1::::<><><>0<>0<><>::
+Timnit Gebru(16).ogv::VideoStreamTheora::1812254425538141124::1796668978::0::1::::<><><>0<>0<><>::
+::res://cenas/::1796676043
+botao_menu.gd::GDScript::6341758794160699868::1796034781::0::1::::<>Button<><>0<>0<><>::
 fase2.tscn::PackedScene::985998270227030709::1796008228::0::1::::<><><>0<>0<><>::uid://cp27nxmdc156d::::res://scripts/fase2/fase2.gd<>uid://bldlkx6jnjd7y::::res://assets/images/Tabuleiro.png<>uid://dkbca1kclnxga::::res://assets/images/fase 2/Livro-fase-2.ogv<>uid://cyw7t02qu8wym::::res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png
-fase2_1920x1080.tscn::PackedScene::6265970128496487915::1796008791::0::1::::<><><>0<>0<><>::uid://cp27nxmdc156d::::res://scripts/fase2/fase2.gd<>uid://bpeifmth8hw6f::::res://scenes/board/Fundo_Tabuleiro.png<>uid://dkbca1kclnxga::::res://assets/images/fase 2/Livro-fase-2.ogv<>uid://cyw7t02qu8wym::::res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png
+fase2_1920x1080.tscn::PackedScene::6265970128496487915::1796676043::0::1::::<><><>0<>0<><>::uid://cp27nxmdc156d::::res://scripts/fase2/fase2.gd<>uid://do1isdjs1lf7q::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3<>uid://bpeifmth8hw6f::::res://scenes/board/Fundo_Tabuleiro.png<>uid://dkbca1kclnxga::::res://assets/images/fase 2/Livro-fase-2.ogv<>uid://bmx86mx8mce3m::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato.mp3<>uid://cyw7t02qu8wym::::res://assets/images/fase 2/12 Sem Ttulo_20261129201308.png<>uid://bc7nsplj7py3d::::res://assets/images/fase 2/Passando-a-pagina.ogv<>uid://c1ec4mbshhfgn::::res://assets/fontes/Poppins-Medium.ttf<>uid://cwl83t7xwrsga::::res://cenas/botao_menu.gd
 ::res://data/::1795985261
 Dados_Mulheres.gd::GDScript::4242493634290031761::1795985261::0::1::::<>Node<><>0<>0<><>::
 Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
 ::res://scenes/::1790726215
-::res://scenes/board/::1796009182
-Board (1).gd::GDScript::5297585545623105484::1796008228::0::1::::<>Control<><>0<>0<><>::
-Board.tscn::PackedScene::2372838967196897593::1796009182::0::1::::<><><>0<>0<><>::uid://chqgpvx4bstlk::::res://scenes/board/Board (1).gd<>uid://bpeifmth8hw6f::::res://scenes/board/Fundo_Tabuleiro.png<>uid://dd25rh2b4omjo::::res://scenes/board/button.gd
+::res://scenes/board/::1796678195
+Board (1).gd::GDScript::5297585545623105484::1796678154::0::1::::<>Control<><>0<>0<><>::
+Board.tscn::PackedScene::2372838967196897593::1796678195::0::1::::<><><>0<>0<><>::uid://chqgpvx4bstlk::::res://scenes/board/Board (1).gd<>uid://bpeifmth8hw6f::::res://scenes/board/Fundo_Tabuleiro.png<>uid://d208hn7yrq0xj::::res://assets/vídeos libras.ogv/Ada Lovelace(01).ogv<>uid://dd25rh2b4omjo::::res://scenes/board/button.gd<>uid://c7dkakwqwfmrb::::res://assets/vídeos libras.ogv/Grace Hopper(02).ogv<>uid://dreh3vuxtnyy::::res://assets/vídeos libras.ogv/Margaret Hamilton(03).ogv<>uid://bf1f335q7oojb::::res://assets/vídeos libras.ogv/Radia Perlman(04).ogv<>uid://bwupn4lireng2::::res://assets/vídeos libras.ogv/Karen Spärck Jones(05).ogv<>uid://djnk8qf5ie26p::::res://assets/vídeos libras.ogv/Susan Kare(06).ogv<>uid://bbo5be5j1ydh2::::res://assets/vídeos libras.ogv/Carol Shaw(07).ogv<>uid://dyr8pcsin5kx7::::res://assets/vídeos libras.ogv/Edith Ranzini(08).ogv<>uid://itegsxnucjpr::::res://assets/vídeos libras.ogv/Frances Allen(09).ogv<>uid://c2vecga0nsaro::::res://assets/vídeos libras.ogv/Barbara Liskov(10).ogv<>uid://bhmlh43ipb6ys::::res://assets/vídeos libras.ogv/Adele Goldberg(11).ogv<>uid://drw64f2qb38gh::::res://assets/vídeos libras.ogv/Mary Kenneth Keller(12).ogv<>uid://cgya5vi5oargy::::res://assets/vídeos libras.ogv/Jean E. Sammet(13).ogv<>uid://dffl0bqiseqk1::::res://assets/vídeos libras.ogv/Sophie Wilson(14).ogv<>uid://c68frm5stvlqu::::res://assets/vídeos libras.ogv/Fei-Fei Li(15).ogv<>uid://024th36ucqn1::::res://assets/vídeos libras.ogv/Timnit Gebru(16).ogv<>uid://bl7tjb80qnomf::::res://assets/vídeos libras.ogv/Lynn Conway(17).ogv<>uid://d235x5m6nidje::::res://assets/vídeos libras.ogv/Shafi Goldwasser(18).ogv<>uid://5nb2hnir35vx::::res://assets/vídeos libras.ogv/Anita Borg(19).ogv<>uid://d1wnj4cwlcg3b::::res://assets/vídeos libras.ogv/Joy Buolamwini(20).ogv<>uid://dpsi5jdqbb4hr::::res://assets/vídeos libras.ogv/Elizabeth Feinler(21).ogv<>uid://b04uyrr54cu3s::::res://assets/vídeos libras.ogv/Marcela Alves Pereira(22).ogv
 button.gd::GDScript::7427419059090315280::1796002757::0::1::::<>Button<><>0<>0<><>::
 Fundo_Tabuleiro.png::CompressedTexture2D::3448006174185416419::1791982113::1791982186::1::::<><><>0<>0<>04b4b6314006210a98b8dd53de028999<>res://.godot/imported/Fundo_Tabuleiro.png-e6e4ffd41d52f11ae9d81f72c9312f48.ctex::
 ResumoHover.gd::GDScript::8956567288201428764::1795893451::0::1::::<>CanvasLayer<><>0<>0<><>::
@@ -109,7 +137,7 @@ ResumeCard.gd::GDScript::7003495652001133405::1791828082::0::1::::<>TextureButto
 ResumeCard.tscn::PackedScene::8007422609974726989::1791990212::0::1::::<><><>0<>0<><>::uid://d4gwwfqnruu2f::::res://assets/images/CartaVerso.png<>uid://c61ssx8xhifld::::res://scenes/card/ResumeCard.gd
 ::res://scenes/main/::1790726215
 Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
-::res://scenes/menu/::1796002399
+::res://scenes/menu/::1796678222
 arco.gd::GDScript::3485394088694495323::1795923592::0::1::::<>Label<><>0<>1<><>::
 BotaoJogar.gdshader::Shader::7235917126749068950::1793708963::0::1::::<><><>0<>0<><>::
 Button2.gd::GDScript::6129139339230010884::1791941345::0::1::::Button2<>TextureButton<><>0<>0<><>::
@@ -118,7 +146,7 @@ buttonImage.gd::GDScript::3121789778443437725::1791835324::0::1::::<>TextureButt
 buttonTurnOn.gd::GDScript::3433525510997550554::1791833109::0::1::::<>Button<><>0<>0<><>::
 button_3.gd::GDScript::5008840253681059770::1791941345::0::1::::button_3<>TextureButton<><>0<>0<><>::
 cliqueIrregular.gd::GDScript::8608763261695735697::1791941345::0::1::::CliqueIrregular<>TextureButton<><>0<>0<><>::
-config_jogo.gd::GDScript::6785524113627422251::1793706165::0::1::::ConfigJogo<>RefCounted<><>0<>0<><>::
+config_jogo.gd::GDScript::6785524113627422251::1796678012::0::1::::ConfigJogo<>Node<><>0<>0<><>::
 GameOver.tscn::PackedScene::6337443466878482777::1791986440::0::1::::<><><>0<>0<><>::uid://btl4h48ex72jc::::res://assets/images/cenarioIluminado.png
 label_1p.gd::GDScript::473182614768905683::1791923940::0::1::::<>Label<><>0<>0<><>::
 label_2p.gd::GDScript::4712559710128393101::1791924362::0::1::::<>Label<><>0<>0<><>::
@@ -130,9 +158,9 @@ radius.gd::GDScript::9159821051234996697::1793710331::0::1::::<>Control<><>0<>0<
 Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
 slider_volume.gd::GDScript::1061284391600337263::1796002399::0::1::::<>HSlider<><>0<>0<><>::
 TelaCreditos.tscn::PackedScene::8565553167150351702::1791832501::0::1::::<><><>0<>0<><>::
-TelaDeTitulo.tscn::PackedScene::90724667104399220::1796002399::0::1::::<><><>0<>0<><>::uid://bflr35bscl1on::::res://scenes/menu/tela_de_titulo2.gd<>uid://blodw2lhw0ijm::::res://assets/images/CenarioLuzApagada.png<>uid://c3cu705ano1lv::::res://assets/videos/videoconfig2.ogv<>uid://yratk1b6ef7c::::res://assets/images/cenarioLuzLigada.png<>uid://duwfcqtv1110h::::res://scenes/menu/cliqueIrregular.gd<>uid://d1t6inqis8wxc::::res://assets/videos/Animacao1Player.ogv<>uid://ctlababb6ysue::::res://scenes/menu/Button2.gd<>uid://dythpcuse6eth::::res://assets/videos/Animacao2Player.ogv<>uid://famth2u5g2ts::::res://assets/images/Mulheres/TituloAdaPairs.png<>uid://do1isdjs1lf7q::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3<>uid://cdmk4qpsngtha::::res://scenes/menu/button_3.gd<>uid://dxoxp4o1mefrd::::res://assets/images/CadeiraIluminada.png<>uid://g0hipkk15788::::res://scenes/menu/label_1p.gd<>uid://cee2gmyfdb3f3::::res://assets/images/CadeiraIluminada2.png<>uid://bpwl6wyp4u1e2::::res://scenes/menu/arco.gd<>uid://bwcbunr4ypddf::::res://assets/images/Botões/botaoescuro.png<>uid://b8e2f1oh27lgf::::res://scenes/menu/label_2p.gd<>uid://uv5vk6xojuta::::res://assets/images/Botões/botaoEscuroHightLight.png<>uid://dc5p01htoqg1o::::res://assets/images/pergaminho.png<>uid://pedg05stttxn::::res://scenes/menu/slider_volume.gd<>uid://16yyxn7tpwln::::res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3
+TelaDeTitulo.tscn::PackedScene::90724667104399220::1796678222::0::1::::<><><>0<>0<><>::uid://bflr35bscl1on::::res://scenes/menu/tela_de_titulo2.gd<>uid://blodw2lhw0ijm::::res://assets/images/CenarioLuzApagada.png<>uid://c3cu705ano1lv::::res://assets/videos/videoconfig2.ogv<>uid://yratk1b6ef7c::::res://assets/images/cenarioLuzLigada.png<>uid://duwfcqtv1110h::::res://scenes/menu/cliqueIrregular.gd<>uid://d1t6inqis8wxc::::res://assets/videos/Animacao1Player.ogv<>uid://ctlababb6ysue::::res://scenes/menu/Button2.gd<>uid://dythpcuse6eth::::res://assets/videos/Animacao2Player.ogv<>uid://famth2u5g2ts::::res://assets/images/Mulheres/TituloAdaPairs.png<>uid://do1isdjs1lf7q::::res://sounds/Efeito-Sonoro-Mouse-Click-Clique-do-Rato (mp3cut.net).mp3<>uid://cdmk4qpsngtha::::res://scenes/menu/button_3.gd<>uid://dxoxp4o1mefrd::::res://assets/images/CadeiraIluminada.png<>uid://g0hipkk15788::::res://scenes/menu/label_1p.gd<>uid://cee2gmyfdb3f3::::res://assets/images/CadeiraIluminada2.png<>uid://bpwl6wyp4u1e2::::res://scenes/menu/arco.gd<>uid://bwcbunr4ypddf::::res://assets/images/Botões/botaoescuro.png<>uid://b8e2f1oh27lgf::::res://scenes/menu/label_2p.gd<>uid://uv5vk6xojuta::::res://assets/images/Botões/botaoEscuroHightLight.png<>uid://dc5p01htoqg1o::::res://assets/images/pergaminho.png<>uid://pedg05stttxn::::res://scenes/menu/slider_volume.gd<>uid://16yyxn7tpwln::::res://sounds/Light-Switch-Sound-Effect (mp3cut.net) (2).mp3
 TelaOpcoes.tscn::PackedScene::6566137306307018472::1791832501::0::1::::<><><>0<>0<><>::res://assets/images/landscape.jpg
-tela_de_titulo2.gd::GDScript::2761156826350569417::1793706165::0::1::::<>Control<><>0<>0<><>::
+tela_de_titulo2.gd::GDScript::2761156826350569417::1796678154::0::1::::<>Control<><>0<>0<><>::
 tela_de_titulo.gd::GDScript::7761841617826449917::1791941693::0::1::::<>RefCounted<><>0<>0<><>::
 TextoEmArco.gd::GDScript::2897685256659573294::1793710448::0::1::::<>Control<><>0<>1<><>::
 ::res://scenes/turn_manager/::1795893451
@@ -142,10 +170,10 @@ Sla.txt::TextFile::-1::1790726215::0::1::::<><><>0<>0<><>::
 turn_manager.gd::GDScript::8563351897754765824::1791925143::0::1::::<>Node<><>0<>0<><>::
 turn_manager.tscn::PackedScene::7719421054107341858::1795893451::0::1::::<><><>0<>0<><>::uid://duaffi0036v17::::res://scenes/turn_manager/turn_manager.gd
 ::res://scripts/::1796005388
-::res://scripts/fase2/::1796007014
-banco_perguntas.gd::GDScript::4635688579140698695::1796005388::0::1::::BancoPerguntas<>RefCounted<><>0<>0<><>::
+::res://scripts/fase2/::1796672819
+banco_perguntas.gd::GDScript::4635688579140698695::1796011250::0::1::::BancoPerguntas<>RefCounted<><>0<>0<><>::
 dados_jogo.gd::GDScript::4233688895426726961::1796005388::0::1::::<>Node<><>0<>0<><>::
-fase2.gd::GDScript::5883379607120335209::1796007014::0::1::::<>Control<><>0<>0<><>::
+fase2.gd::GDScript::5883379607120335209::1796672819::0::1::::<>Control<><>0<>0<><>::
 ::res://sounds/::1791990221
 card-place-1.ogg::AudioStreamOggVorbis::4433277367510947314::1791943036::1791943091::1::::<><><>0<>0<>ca85c020f25c7c04ca77985174faf2ec<>res://.godot/imported/card-place-1.ogg-431c6686185618854327a5bc4224150f.oggvorbisstr::
 card-place-4.ogg::AudioStreamOggVorbis::8362217611443900331::1791943036::1791943091::1::::<><><>0<>0<>523f99b3a0c06a2410555271ff777db6<>res://.godot/imported/card-place-4.ogg-4d183f31989d7b256c89910d6a3fa324.oggvorbisstr::

@@ -2,7 +2,29 @@
 
 [ext_resource type="Script" uid="uid://chqgpvx4bstlk" path="res://scenes/board/Board (1).gd" id="1_6puts"]
 [ext_resource type="Texture2D" uid="uid://bpeifmth8hw6f" path="res://scenes/board/Fundo_Tabuleiro.png" id="2_4vko3"]
+[ext_resource type="VideoStream" uid="uid://d208hn7yrq0xj" path="res://assets/vídeos libras.ogv/Ada Lovelace(01).ogv" id="2_pb24o"]
 [ext_resource type="Script" uid="uid://dd25rh2b4omjo" path="res://scenes/board/button.gd" id="3_kmmm1"]
+[ext_resource type="VideoStream" uid="uid://c7dkakwqwfmrb" path="res://assets/vídeos libras.ogv/Grace Hopper(02).ogv" id="3_u2226"]
+[ext_resource type="VideoStream" uid="uid://dreh3vuxtnyy" path="res://assets/vídeos libras.ogv/Margaret Hamilton(03).ogv" id="4_rqex7"]
+[ext_resource type="VideoStream" uid="uid://bf1f335q7oojb" path="res://assets/vídeos libras.ogv/Radia Perlman(04).ogv" id="5_xwma8"]
+[ext_resource type="VideoStream" uid="uid://bwupn4lireng2" path="res://assets/vídeos libras.ogv/Karen Spärck Jones(05).ogv" id="6_tmci4"]
+[ext_resource type="VideoStream" uid="uid://djnk8qf5ie26p" path="res://assets/vídeos libras.ogv/Susan Kare(06).ogv" id="7_conc0"]
+[ext_resource type="VideoStream" uid="uid://bbo5be5j1ydh2" path="res://assets/vídeos libras.ogv/Carol Shaw(07).ogv" id="8_o2362"]
+[ext_resource type="VideoStream" uid="uid://dyr8pcsin5kx7" path="res://assets/vídeos libras.ogv/Edith Ranzini(08).ogv" id="9_kqa0e"]
+[ext_resource type="VideoStream" uid="uid://itegsxnucjpr" path="res://assets/vídeos libras.ogv/Frances Allen(09).ogv" id="10_soidt"]
+[ext_resource type="VideoStream" uid="uid://c2vecga0nsaro" path="res://assets/vídeos libras.ogv/Barbara Liskov(10).ogv" id="11_cgjag"]
+[ext_resource type="VideoStream" uid="uid://bhmlh43ipb6ys" path="res://assets/vídeos libras.ogv/Adele Goldberg(11).ogv" id="12_yvkoe"]
+[ext_resource type="VideoStream" uid="uid://drw64f2qb38gh" path="res://assets/vídeos libras.ogv/Mary Kenneth Keller(12).ogv" id="13_qob76"]
+[ext_resource type="VideoStream" uid="uid://cgya5vi5oargy" path="res://assets/vídeos libras.ogv/Jean E. Sammet(13).ogv" id="14_r3tve"]
+[ext_resource type="VideoStream" uid="uid://dffl0bqiseqk1" path="res://assets/vídeos libras.ogv/Sophie Wilson(14).ogv" id="15_8xqwo"]
+[ext_resource type="VideoStream" uid="uid://c68frm5stvlqu" path="res://assets/vídeos libras.ogv/Fei-Fei Li(15).ogv" id="16_xxndu"]
+[ext_resource type="VideoStream" uid="uid://024th36ucqn1" path="res://assets/vídeos libras.ogv/Timnit Gebru(16).ogv" id="17_vqg68"]
+[ext_resource type="VideoStream" uid="uid://bl7tjb80qnomf" path="res://assets/vídeos libras.ogv/Lynn Conway(17).ogv" id="18_fibjx"]
+[ext_resource type="VideoStream" uid="uid://d235x5m6nidje" path="res://assets/vídeos libras.ogv/Shafi Goldwasser(18).ogv" id="19_4hcev"]
+[ext_resource type="VideoStream" uid="uid://5nb2hnir35vx" path="res://assets/vídeos libras.ogv/Anita Borg(19).ogv" id="20_pm21c"]
+[ext_resource type="VideoStream" uid="uid://d1wnj4cwlcg3b" path="res://assets/vídeos libras.ogv/Joy Buolamwini(20).ogv" id="21_yrxts"]
+[ext_resource type="VideoStream" uid="uid://dpsi5jdqbb4hr" path="res://assets/vídeos libras.ogv/Elizabeth Feinler(21).ogv" id="22_l0itm"]
+[ext_resource type="VideoStream" uid="uid://b04uyrr54cu3s" path="res://assets/vídeos libras.ogv/Marcela Alves Pereira(22).ogv" id="23_epqfn"]
 
 [node name="Board" type="Control" unique_id=1960720660]
 layout_mode = 3
@@ -12,9 +34,11 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_6puts")
-quantidade_de_pares = 2
-colunas = 2
-tempo_memorizacao_fase1 = 0.0
+colunas_3_jogadores = 10
+colunas_4_jogadores = 10
+tempo_memorizacao_fase1 = 5.0
+fator_tamanho = 1.0
+videos_libras = Array[VideoStream]([ExtResource("2_pb24o"), ExtResource("3_u2226"), ExtResource("4_rqex7"), ExtResource("5_xwma8"), ExtResource("6_tmci4"), ExtResource("7_conc0"), ExtResource("8_o2362"), ExtResource("9_kqa0e"), ExtResource("10_soidt"), ExtResource("11_cgjag"), ExtResource("12_yvkoe"), ExtResource("13_qob76"), ExtResource("14_r3tve"), ExtResource("15_8xqwo"), ExtResource("16_xxndu"), ExtResource("17_vqg68"), ExtResource("18_fibjx"), ExtResource("19_4hcev"), ExtResource("20_pm21c"), ExtResource("21_yrxts"), ExtResource("22_l0itm"), ExtResource("23_epqfn")])
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=850375436]
 layout_mode = 1
@@ -73,5 +97,16 @@ offset_top = 585.0
 offset_right = 1152.0
 offset_bottom = 647.0
 script = ExtResource("3_kmmm1")
+
+[node name="VideoLibras" type="VideoStreamPlayer" parent="." unique_id=2026123357]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -175.0
+offset_bottom = 202.0
+grow_horizontal = 0
+expand = true
+loop = true
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

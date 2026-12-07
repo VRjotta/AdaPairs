@@ -92,7 +92,7 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[node name="MenuInicial" type="Control" unique_id=457780716 node_paths=PackedStringArray("imagem_fundo", "som_clique", "som_voltar", "botao_jogar", "botao_configuracoes", "painel_selecao", "botao_voltar_selecao", "botao_1p", "silhueta_1p", "botao_2p", "silhueta_2p", "painel_configuracoes", "botao_voltar_config", "botao_aba_audio", "botao_aba_idioma", "aba_audio", "aba_idioma", "slider_volume", "botao_idioma_pt", "botao_idioma_en", "botao_idioma_es", "video_player", "tela_fade")]
+[node name="MenuInicial" type="Control" unique_id=457780716 node_paths=PackedStringArray("imagem_fundo", "som_clique", "som_voltar", "botao_jogar", "botao_configuracoes", "painel_selecao", "botao_voltar_selecao", "botao_1p", "silhueta_1p", "botao_2p", "silhueta_2p", "painel_configuracoes", "botao_voltar_config", "botao_aba_audio", "botao_aba_idioma", "aba_audio", "aba_idioma", "slider_volume", "botao_idioma_pt", "botao_idioma_en", "botao_idioma_es", "botao_idioma_libras", "video_player", "tela_fade")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -126,6 +126,7 @@ slider_volume = NodePath("PainelConfiguracoes/AbaAudio/SliderVolume")
 botao_idioma_pt = NodePath("PainelConfiguracoes/AbaIdioma/BotaoPT")
 botao_idioma_en = NodePath("PainelConfiguracoes/AbaIdioma/BotaoEN")
 botao_idioma_es = NodePath("PainelConfiguracoes/AbaIdioma/BotaoES")
+botao_idioma_libras = NodePath("PainelConfiguracoes/AbaIdioma/BotaoL")
 video_player = NodePath("VideoStreamPlayer")
 video_config = ExtResource("2_fxypb")
 video_1p = ExtResource("4_pw7of")
@@ -242,7 +243,6 @@ vertical_offset = 18.0
 text_color = Color(0.0142752165, 0.014275218, 0.014275218, 1)
 
 [node name="PainelSelecao" type="Control" parent="." unique_id=465539301]
-visible = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
@@ -359,10 +359,10 @@ offset_bottom = 42.0
 
 [node name="BotaoPT" type="Button" parent="PainelConfiguracoes/AbaIdioma" unique_id=946594608]
 layout_mode = 0
-offset_left = 502.0
-offset_top = 229.0
-offset_right = 632.0
-offset_bottom = 287.0
+offset_left = 505.0
+offset_top = 217.0
+offset_right = 635.0
+offset_bottom = 275.0
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_jex3w")
 text = "IDIOMA_PT"
@@ -370,10 +370,10 @@ clip_text = true
 
 [node name="BotaoEN" type="Button" parent="PainelConfiguracoes/AbaIdioma" unique_id=1328614110]
 layout_mode = 0
-offset_left = 502.0
-offset_top = 308.0
-offset_right = 634.0
-offset_bottom = 364.0
+offset_left = 504.0
+offset_top = 284.0
+offset_right = 636.0
+offset_bottom = 340.0
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ym0sq")
 text = "IDIOMA_EN"
@@ -381,13 +381,24 @@ clip_text = true
 
 [node name="BotaoES" type="Button" parent="PainelConfiguracoes/AbaIdioma" unique_id=196767634]
 layout_mode = 0
-offset_left = 501.0
-offset_top = 388.0
-offset_right = 633.0
-offset_bottom = 444.0
+offset_left = 504.0
+offset_top = 351.0
+offset_right = 636.0
+offset_bottom = 407.0
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_ym0sq")
 text = "IDIOMA_ES"
+clip_text = true
+
+[node name="BotaoL" type="Button" parent="PainelConfiguracoes/AbaIdioma" unique_id=970174117]
+layout_mode = 0
+offset_left = 385.0
+offset_top = 424.0
+offset_right = 758.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_ym0sq")
+text = "IDIOMA_LIBRAS"
 clip_text = true
 
 [node name="BotaoVoltarConfig" type="Button" parent="PainelConfiguracoes" unique_id=1549109960]
